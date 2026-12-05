@@ -15,6 +15,7 @@ session = requests.Session()
 session.headers["User-Agent"] = USER_AGENT
 
 _robots_cache: dict[str, urllib.robotparser.RobotFileParser] = {}
+_robots_note: dict[str, str] = {}  # why a site is off-limits, for the log
 
 
 def allowed_by_robots(url: str) -> bool:
@@ -29,21 +30,28 @@ def allowed_by_robots(url: str) -> bool:
             r = session.get(root + "/robots.txt", timeout=TIMEOUT)
             if r.status_code in (401, 403):
                 rp.disallow_all = True
+                _robots_note[root] = f"robots.txt returned HTTP {r.status_code} (site blocks us)"
             elif r.status_code >= 400:
                 rp.allow_all = True
             else:
                 rp.parse(r.text.splitlines())
-        except requests.RequestException:
+        except requests.RequestException as e:
             rp.disallow_all = True  # can't check, so don't scrape
+            _robots_note[root] = f"could not reach robots.txt ({type(e).__name__})"
         rp.modified()  # mark as checked; otherwise can_fetch() always says no
         _robots_cache[root] = rp
     return _robots_cache[root].can_fetch(USER_AGENT, url)
 
 
+def robots_note(url: str) -> str:
+    parts = urlparse(url)
+    return _robots_note.get(f"{parts.scheme}://{parts.netloc}", "robots.txt rules")
+
+
 def get(url: str) -> requests.Response:
     """Polite GET: checks robots.txt, waits between requests, raises on errors."""
     if not allowed_by_robots(url):
-        raise PermissionError(f"robots.txt does not allow {url}")
+        raise PermissionError(f"not allowed: {robots_note(url)} for {url}")
     time.sleep(PAUSE)
     r = session.get(url, timeout=TIMEOUT)
     r.raise_for_status()
