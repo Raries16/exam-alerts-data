@@ -1,12 +1,13 @@
 {
   "is_sample": false,
-  "generated_at": "2026-12-05T13:31:21+05:30",
+  "schema": 2,
+  "generated_at": "2026-12-05T16:23:48+05:30",
   "sources": [
     {
       "source": "nta.ac.in",
       "ok": true,
-      "found": 67,
-      "new": 0
+      "found": 68,
+      "new": 1
     },
     {
       "source": "ssc.gov.in",
@@ -23,36 +24,70 @@
   ],
   "notifications": [
     {
+      "id": "f7b240c7598e81f0",
+      "category": "Teaching & Research",
+      "title": "Regarding the Examination Date for Course Code IMB26_MG250-SWAYAM July 2026 Semester Examination-reg",
+      "posted_date": "2026-12-05",
+      "source": "nta.ac.in",
+      "link": "https://nta.ac.in/Download/Notice/Notice_20261205140749.pdf",
+      "type": "Exam Date",
+      "org": "NTA",
+      "group": "Teaching & Research",
+      "state": "All India",
+      "exam": "SWAYAM"
+    },
+    {
       "id": "982bf6fff9970ed4",
-      "category": "Entrance Exams",
+      "category": "Teaching & Research",
       "title": "Re-opening of the Online Application Portal for SHRESHTA (NETS)-2027.reg.",
       "posted_date": "2026-12-05",
       "source": "nta.ac.in",
-      "link": "https://nta.ac.in/Download/Notice/Notice_20261205124428.pdf"
+      "link": "https://nta.ac.in/Download/Notice/Notice_20261205124428.pdf",
+      "type": "Jobs",
+      "org": "NTA",
+      "group": "Teaching & Research",
+      "state": "All India",
+      "exam": "SHRESHTA",
+      "badge": "Form re-opened"
     },
     {
       "id": "e6aef8c24f8208fa",
-      "category": "SSC",
+      "category": "Central Govt Jobs",
       "title": "Sub Inspector in Delhi Police and CAPFs Examination 2025 (Paper-II): Uploading of Tentative Answer Keys along with Candidates’ Response Sheet(s) and inviting challenges thereon",
       "posted_date": "2026-12-04",
       "source": "ssc.gov.in",
-      "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Writeup_tentative_04122026.pdf"
+      "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Writeup_tentative_04122026.pdf",
+      "type": "Answer Key",
+      "org": "SSC",
+      "group": "Central Govt Jobs",
+      "state": "All India",
+      "exam": "SSC CPO (SI)"
     },
     {
       "id": "8e07cb2d14e2244b",
-      "category": "SSC",
+      "category": "Central Govt Jobs",
       "title": "Corrigendum to the Notice of Grade 'C' Stenographers Limited Departmental Competitive Examination, 2026",
       "posted_date": "2026-12-04",
       "source": "ssc.gov.in",
-      "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Corrigendum_English_04122026.pdf"
+      "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Corrigendum_English_04122026.pdf",
+      "type": "Notice",
+      "org": "SSC",
+      "group": "Central Govt Jobs",
+      "state": "All India",
+      "exam": "SSC Departmental Exams"
     },
     {
       "id": "3bd2e4ac49c761ae",
-      "category": "SSC",
+      "category": "Central Govt Jobs",
       "title": "Important Notice - Scheduling of CAG - SAS/RA/I/CPD-I, II and III Examination-2 of 2026",
       "posted_date": "2026-12-03",
       "source": "ssc.gov.in",
-      "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/notice_03122026.pdf"
+      "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/notice_03122026.pdf",
+      "type": "Exam Date",
+      "org": "SSC",
+      "group": "Central Govt Jobs",
+      "state": "All India",
+      "exam": "SSC Departmental Exams"
     },
     {
       "id": "05655159abf8cc10",
@@ -60,7 +95,12 @@
       "title": "Link for uploading Documents by the Provisionally Shortlisted Candidates for Interview of CRP-PO/MTs-XVI",
       "posted_date": "2026-12-03",
       "source": "ibps.in",
-      "link": "https://ibpsreg.ibps.in/crppoxvijun26/docupload26"
+      "link": "https://ibpsreg.ibps.in/crppoxvijun26/docupload26",
+      "type": "Result",
+      "org": "IBPS",
+      "group": "Banking",
+      "state": "All India",
+      "exam": "IBPS PO"
     },
     {
       "id": "f40b339ee91c1f3b",
@@ -68,15 +108,26 @@
       "title": "Interview Call Letter for CRP-PO/MTs-XVI",
       "posted_date": "2026-12-02",
       "source": "ibps.in",
-      "link": "https://ibpsreg.ibps.in/crppoxvijun26/intcla_nove26/login.php?appid=df2c4d47a33e8a7ef438c4057fe33cc1"
+      "link": "https://ibpsreg.ibps.in/crppoxvijun26/intcla_nove26/login.php?appid=df2c4d47a33e8a7ef438c4057fe33cc1",
+      "type": "Admit Card",
+      "org": "IBPS",
+      "group": "Banking",
+      "state": "All India",
+      "exam": "IBPS PO"
     },
     {
       "id": "aa370dfd8c9b99f3",
-      "category": "Entrance Exams",
+      "category": "Defence",
       "title": "Extension of Registration Dates for the All India Sainik Schools Entrance Examination (AISSEE)–2027-reg.",
       "posted_date": "2026-12-02",
       "source": "nta.ac.in",
-      "link": "https://nta.ac.in/Download/Notice/Notice_20261202190130.pdf"
+      "link": "https://nta.ac.in/Download/Notice/Notice_20261202190130.pdf",
+      "type": "Jobs",
+      "org": "NTA",
+      "group": "Defence",
+      "state": "All India",
+      "exam": "Sainik School (AISSEE)",
+      "badge": "Date extended"
     },
     {
       "id": "8098b921ea48925c",
@@ -84,47 +135,78 @@
       "title": "Link for Selecting Examination Centre for Direct Recruitment of Server Administrator, Assistant & Programming Assistant on Regular Basis in IBPS",
       "posted_date": "2026-12-02",
       "source": "ibps.in",
-      "link": "https://ibpsreg.ibps.in/ibpsafeb26/dcm_nove26/"
+      "link": "https://ibpsreg.ibps.in/ibpsafeb26/dcm_nove26/",
+      "type": "Notice",
+      "org": "IBPS",
+      "group": "Banking",
+      "state": "All India",
+      "exam": "IBPS Recruitment"
     },
     {
       "id": "64fa3376bf1b01bb",
-      "category": "Entrance Exams",
+      "category": "Defence",
       "title": "Extension of Last Date for Submission of Online Application Form for Common Entrance Examination for Army Cadet College-January 2027-reg.",
       "posted_date": "2026-12-02",
       "source": "nta.ac.in",
-      "link": "https://nta.ac.in/Download/Notice/Notice_20261202191413.pdf"
+      "link": "https://nta.ac.in/Download/Notice/Notice_20261202191413.pdf",
+      "type": "Jobs",
+      "org": "NTA",
+      "group": "Defence",
+      "state": "All India",
+      "exam": "Army Cadet College",
+      "badge": "Date extended"
     },
     {
       "id": "5b8f9ee7694656fe",
-      "category": "SSC",
+      "category": "Central Govt Jobs",
       "title": "Annual Departmental Typing Test (English/Hindi) and Stenographer Skill Test (English/Hindi) (80/100/ 120 WPM) Examination 2026 is to be held in the 1st week of March-2027-reg",
       "posted_date": "2026-12-02",
       "source": "ssc.gov.in",
-      "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/notice_02122026.pdf"
+      "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/notice_02122026.pdf",
+      "type": "Notice",
+      "org": "SSC",
+      "group": "Central Govt Jobs",
+      "state": "All India",
+      "exam": "SSC Departmental Exams"
     },
     {
       "id": "2792b41210b8a4d0",
-      "category": "Entrance Exams",
+      "category": "Teaching & Research",
       "title": "Correction in the particulars of the online Application Form of SHRESHTA (NETS)-2027",
       "posted_date": "2026-12-02",
       "source": "nta.ac.in",
-      "link": "https://nta.ac.in/Download/Notice/Notice_20261202151527.pdf"
+      "link": "https://nta.ac.in/Download/Notice/Notice_20261202151527.pdf",
+      "type": "Notice",
+      "org": "NTA",
+      "group": "Teaching & Research",
+      "state": "All India",
+      "exam": "SHRESHTA"
     },
     {
       "id": "a8c841892322b304",
-      "category": "Entrance Exams",
+      "category": "Teaching & Research",
       "title": "Display of Admit Cards of Study Webs of Active Learning for Young Aspiring Minds (SWAYAM) July 2026 Semester Exams-reg.",
       "posted_date": "2026-12-01",
       "source": "nta.ac.in",
-      "link": "https://nta.ac.in/Download/Notice/Notice_20261201202246.pdf"
+      "link": "https://nta.ac.in/Download/Notice/Notice_20261201202246.pdf",
+      "type": "Admit Card",
+      "org": "NTA",
+      "group": "Teaching & Research",
+      "state": "All India",
+      "exam": "SWAYAM"
     },
     {
       "id": "4c9a0baf366daa78",
-      "category": "Entrance Exams",
+      "category": "Teaching & Research",
       "title": "Opening of Portal for Submission of Scribe details by Eligible PwD/PwBD candidates for UGC-NET December 2026-reg.",
       "posted_date": "2026-12-01",
       "source": "nta.ac.in",
-      "link": "https://nta.ac.in/Download/Notice/Notice_20261201132332.pdf"
+      "link": "https://nta.ac.in/Download/Notice/Notice_20261201132332.pdf",
+      "type": "Notice",
+      "org": "NTA",
+      "group": "Teaching & Research",
+      "state": "All India",
+      "exam": "UGC-NET"
     },
     {
       "id": "ff85131224f3d269",
@@ -132,39 +214,64 @@
       "title": "Provisional Allotment under Reserve List for CRP-RRBs–XIV-Officer Scale –I, II & III",
       "posted_date": "2026-11-30",
       "source": "ibps.in",
-      "link": "https://www.ibps.in/index.php/rural-bank-xiv/"
+      "link": "https://www.ibps.in/index.php/rural-bank-xiv/",
+      "type": "Result",
+      "org": "IBPS",
+      "group": "Banking",
+      "state": "All India",
+      "exam": "IBPS RRB"
     },
     {
       "id": "6aff608d14c9cbd2",
-      "category": "Entrance Exams",
+      "category": "Engineering & Medical Entrance",
       "title": "Correction in the Particulars of the Online Application Form for NIFTEE-2027 reg.",
       "posted_date": "2026-11-30",
       "source": "nta.ac.in",
-      "link": "https://nta.ac.in/Download/Notice/Notice_20261130122913.PDF"
+      "link": "https://nta.ac.in/Download/Notice/Notice_20261130122913.PDF",
+      "type": "Notice",
+      "org": "NTA",
+      "group": "Engineering & Medical Entrance",
+      "state": "All India",
+      "exam": "NIFT Entrance"
     },
     {
       "id": "689a0b5886685ee2",
-      "category": "Entrance Exams",
+      "category": "Teaching & Research",
       "title": "Seeking Scribe details for availing the facility of Scribe by PwD/PwBD candidates in Joint CSIR-UGC NET December 2026-reg.",
       "posted_date": "2026-11-30",
       "source": "nta.ac.in",
-      "link": "https://nta.ac.in/Download/Notice/Notice_20261130173253.pdf"
+      "link": "https://nta.ac.in/Download/Notice/Notice_20261130173253.pdf",
+      "type": "Notice",
+      "org": "NTA",
+      "group": "Teaching & Research",
+      "state": "All India",
+      "exam": "CSIR-UGC NET"
     },
     {
       "id": "4e4d0313f4943a01",
-      "category": "Entrance Exams",
+      "category": "Defence",
       "title": "Release of Admit Cards for Rashtriya Indian Military College Entrance Examination (RIMCEE) – 2026- Reg",
       "posted_date": "2026-11-30",
       "source": "nta.ac.in",
-      "link": "https://nta.ac.in/Download/Notice/Notice_20261130212307.pdf"
+      "link": "https://nta.ac.in/Download/Notice/Notice_20261130212307.pdf",
+      "type": "Admit Card",
+      "org": "NTA",
+      "group": "Defence",
+      "state": "All India",
+      "exam": "RIMC Entrance"
     },
     {
       "id": "c1d5f2fa7fbf46e2",
-      "category": "Entrance Exams",
+      "category": "Teaching & Research",
       "title": "Opportunity for candidates allotted an Examination City outside their four preferences to select another Examination City-Joint CSIR-UGC NET December 2026-reg.",
       "posted_date": "2026-11-28",
       "source": "nta.ac.in",
-      "link": "https://nta.ac.in/Download/Notice/Notice_20261128230042.PDF"
+      "link": "https://nta.ac.in/Download/Notice/Notice_20261128230042.PDF",
+      "type": "Admit Card",
+      "org": "NTA",
+      "group": "Teaching & Research",
+      "state": "All India",
+      "exam": "CSIR-UGC NET"
     },
     {
       "id": "231d13ab27a387cd",
@@ -172,15 +279,25 @@
       "title": "Online Preliminary Exam Call Letter for CRP-RRBs-XV- Office Assistant (Multipurpose)",
       "posted_date": "2026-11-28",
       "source": "ibps.in",
-      "link": "https://www.ibps.in/index.php/rural-bank-xv/"
+      "link": "https://www.ibps.in/index.php/rural-bank-xv/",
+      "type": "Admit Card",
+      "org": "IBPS",
+      "group": "Banking",
+      "state": "All India",
+      "exam": "IBPS RRB"
     },
     {
       "id": "c1c818df870a7ce4",
-      "category": "SSC",
+      "category": "Central Govt Jobs",
       "title": "Final Vacancy for Multi-Tasking(Non-Technical) and Havaldar (CBIC and CBN) Examination 2025",
       "posted_date": "2026-11-27",
       "source": "ssc.gov.in",
-      "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/vacancy_27112026.pdf"
+      "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/vacancy_27112026.pdf",
+      "type": "Notice",
+      "org": "SSC",
+      "group": "Central Govt Jobs",
+      "state": "All India",
+      "exam": "SSC MTS"
     },
     {
       "id": "bef378b9ac1fc365",
@@ -188,967 +305,1564 @@
       "title": "Scores of Online Main Examination for CRP-PO/MT-XVI",
       "posted_date": "2026-11-27",
       "source": "ibps.in",
-      "link": "https://www.ibps.in/index.php/management-trainees-xvi/"
+      "link": "https://www.ibps.in/index.php/management-trainees-xvi/",
+      "type": "Result",
+      "org": "IBPS",
+      "group": "Banking",
+      "state": "All India",
+      "exam": "IBPS PO"
     },
     {
       "id": "73c877050b22a0b2",
-      "category": "Entrance Exams",
+      "category": "Engineering & Medical Entrance",
       "title": "Correction in Particulars of Online Application Form of Joint Entrance Examination(Main) - 2027 (Session 1)- Reg.",
       "posted_date": "2026-11-27",
       "source": "nta.ac.in",
-      "link": "https://nta.ac.in/Download/Notice/Notice_20261127125048.pdf"
+      "link": "https://nta.ac.in/Download/Notice/Notice_20261127125048.pdf",
+      "type": "Notice",
+      "org": "NTA",
+      "group": "Engineering & Medical Entrance",
+      "state": "All India",
+      "exam": "JEE Main"
     },
     {
       "id": "6c0fb22184d2994a",
-      "category": "SSC",
+      "category": "Central Govt Jobs",
       "title": "Important Notice-Re-Exam of SI in DP and CAPFs Examination, 2026 (Paper-1)",
       "posted_date": "2026-11-27",
       "source": "ssc.gov.in",
-      "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_for_re-exam_SICPO_2026_27112026.pdf"
+      "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_for_re-exam_SICPO_2026_27112026.pdf",
+      "type": "Notice",
+      "org": "SSC",
+      "group": "Central Govt Jobs",
+      "state": "All India",
+      "exam": "SSC CPO (SI)"
     },
     {
       "id": "50867f46a6946efc",
-      "category": "Entrance Exams",
+      "category": "Teaching & Research",
       "title": "Advance Intimation of Examination City allotted to the Applicants of the Joint CSIR-UGC NET December 2026 Examination",
       "posted_date": "2026-11-27",
       "source": "nta.ac.in",
-      "link": "https://nta.ac.in/Download/Notice/Notice_20261127225543.pdf"
+      "link": "https://nta.ac.in/Download/Notice/Notice_20261127225543.pdf",
+      "type": "Admit Card",
+      "org": "NTA",
+      "group": "Teaching & Research",
+      "state": "All India",
+      "exam": "CSIR-UGC NET"
     },
     {
       "id": "fbb598c3ccf3355b",
-      "category": "Entrance Exams",
+      "category": "Teaching & Research",
       "title": "Opportunity for candidates allotted an Examination City outside their four preferences to select another Examination City – UGC-NET December 2026 – reg.",
       "posted_date": "2026-11-26",
       "source": "nta.ac.in",
-      "link": "https://nta.ac.in/Download/Notice/Notice_20261126205025.pdf"
+      "link": "https://nta.ac.in/Download/Notice/Notice_20261126205025.pdf",
+      "type": "Admit Card",
+      "org": "NTA",
+      "group": "Teaching & Research",
+      "state": "All India",
+      "exam": "UGC-NET"
     },
     {
       "id": "d68bc87467e77a12",
-      "category": "Entrance Exams",
+      "category": "Defence",
       "title": "Advance Intimation of Examination City allotted to the applicants of the Rashtriya Military School Common Entrance Test (RMS CET)-2026- Reg.",
       "posted_date": "2026-11-26",
       "source": "nta.ac.in",
-      "link": "https://nta.ac.in/Download/Notice/Notice_20261126182327.pdf"
+      "link": "https://nta.ac.in/Download/Notice/Notice_20261126182327.pdf",
+      "type": "Admit Card",
+      "org": "NTA",
+      "group": "Defence",
+      "state": "All India",
+      "exam": "Military School (RMS CET)"
     },
     {
       "id": "f2f1a20ab18f4058",
-      "category": "Entrance Exams",
+      "category": "Teaching & Research",
       "title": "Advance Intimation of Examination City for UGC-NET December 2026 – reg.",
       "posted_date": "2026-11-25",
       "source": "nta.ac.in",
-      "link": "https://nta.ac.in/Download/Notice/Notice_20261125231704.pdf"
+      "link": "https://nta.ac.in/Download/Notice/Notice_20261125231704.pdf",
+      "type": "Admit Card",
+      "org": "NTA",
+      "group": "Teaching & Research",
+      "state": "All India",
+      "exam": "UGC-NET"
     },
     {
       "id": "e9461fa553605e98",
-      "category": "Entrance Exams",
+      "category": "Central Govt Jobs",
       "title": "Engagement of Office Assistant (OA) at NTA on contractual basis",
       "posted_date": "2026-11-25",
       "source": "nta.ac.in",
-      "link": "https://nta.ac.in/Download/Notice/Notice_20261125203042.pdf"
+      "link": "https://nta.ac.in/Download/Notice/Notice_20261125203042.pdf",
+      "type": "Jobs",
+      "org": "NTA",
+      "group": "Central Govt Jobs",
+      "state": "All India",
+      "exam": "NTA Recruitment"
     },
     {
       "id": "93fc7072c7227f34",
-      "category": "SSC",
+      "category": "Central Govt Jobs",
       "title": "Important Notice - Change in PET/PST Centre of candidates in Constable (GD) in Central Armed Police Forces (CAPFs) and SSF, and Rifleman (GD) in Assam Rifles Examination, 2026",
       "posted_date": "2026-11-25",
       "source": "ssc.gov.in",
-      "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Important notice GD Constable 2026_25112026.pdf"
+      "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Important notice GD Constable 2026_25112026.pdf",
+      "type": "Notice",
+      "org": "SSC",
+      "group": "Central Govt Jobs",
+      "state": "All India",
+      "exam": "SSC GD Constable"
     },
     {
       "id": "4cec48ac9015e9ca",
-      "category": "Entrance Exams",
+      "category": "Defence",
       "title": "Important Advisory to Candidates Regarding Examination Schedule, Reporting Time, Lunch Break and Other Instructions for RIMC Entrance Examination Scheduled on 06 December 2026.",
       "posted_date": "2026-11-25",
       "source": "nta.ac.in",
-      "link": "https://nta.ac.in/Download/Notice/Notice_20261125175249.pdf"
+      "link": "https://nta.ac.in/Download/Notice/Notice_20261125175249.pdf",
+      "type": "Exam Date",
+      "org": "NTA",
+      "group": "Defence",
+      "state": "All India",
+      "exam": "RIMC Entrance"
     },
     {
       "id": "ec55cd0fb594d3e7",
-      "category": "Entrance Exams",
+      "category": "Management",
       "title": "Inviting Online Applications for Common Management Admission Test(CMAT)-2027-reg.",
       "posted_date": "2026-11-23",
       "source": "nta.ac.in",
-      "link": "https://nta.ac.in/Download/Notice/Notice_20261123210726.pdf"
+      "link": "https://nta.ac.in/Download/Notice/Notice_20261123210726.pdf",
+      "type": "Jobs",
+      "org": "NTA",
+      "group": "Management",
+      "state": "All India",
+      "exam": "CMAT"
     },
     {
       "id": "d66c009de260b68a",
-      "category": "SSC",
+      "category": "Central Govt Jobs",
       "title": "Information regarding the city of examination and Admission Certificate for the candidates of Combined Higher Secondary (10+2) Level Examination, 2026 (Computer Based Examination) (Tier-I)",
       "posted_date": "2026-11-23",
       "source": "ssc.gov.in",
-      "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/notice_23112026.pdf"
+      "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/notice_23112026.pdf",
+      "type": "Admit Card",
+      "org": "SSC",
+      "group": "Central Govt Jobs",
+      "state": "All India",
+      "exam": "SSC CHSL"
     },
     {
       "id": "fb21a80426ef0978",
-      "category": "Entrance Exams",
+      "category": "Teaching & Research",
       "title": "Subject-wise Schedule of Joint CSIR-UGC NET December 2026",
       "posted_date": "2026-11-20",
       "source": "nta.ac.in",
-      "link": "https://nta.ac.in/Download/Notice/Notice_20261120161527.pdf"
+      "link": "https://nta.ac.in/Download/Notice/Notice_20261120161527.pdf",
+      "type": "Exam Date",
+      "org": "NTA",
+      "group": "Teaching & Research",
+      "state": "All India",
+      "exam": "CSIR-UGC NET"
     },
     {
       "id": "9e501140070d29c8",
-      "category": "Entrance Exams",
+      "category": "Teaching & Research",
       "title": "Advance City Intimation Slip for the Candidates of Study Webs of Active Learning for Young Aspiring Minds(SWAYAM) July 2026 Semester Exams-reg.",
       "posted_date": "2026-11-20",
       "source": "nta.ac.in",
-      "link": "https://nta.ac.in/Download/Notice/Notice_20261120160752.pdf"
+      "link": "https://nta.ac.in/Download/Notice/Notice_20261120160752.pdf",
+      "type": "Admit Card",
+      "org": "NTA",
+      "group": "Teaching & Research",
+      "state": "All India",
+      "exam": "SWAYAM"
     },
     {
       "id": "46c5253c5d03893c",
-      "category": "Entrance Exams",
+      "category": "Central Govt Jobs",
       "title": "Publication of Vacancy Notification for Various Posts in the NTA",
       "posted_date": "2026-11-20",
       "source": "nta.ac.in",
-      "link": "https://nta.ac.in/Download/Notice/Notice_20261120110558.pdf"
+      "link": "https://nta.ac.in/Download/Notice/Notice_20261120110558.pdf",
+      "type": "Jobs",
+      "org": "NTA",
+      "group": "Central Govt Jobs",
+      "state": "All India",
+      "exam": "NTA Recruitment"
     },
     {
       "id": "cafd9a22298c8254",
-      "category": "Entrance Exams",
+      "category": "Teaching & Research",
       "title": "Public Notice for Subject-wise schedule of UGC-NET December 2026 Examination-Reg.",
       "posted_date": "2026-11-19",
       "source": "nta.ac.in",
-      "link": "https://nta.ac.in/Download/Notice/Notice_20261119125453.pdf"
+      "link": "https://nta.ac.in/Download/Notice/Notice_20261119125453.pdf",
+      "type": "Exam Date",
+      "org": "NTA",
+      "group": "Teaching & Research",
+      "state": "All India",
+      "exam": "UGC-NET"
     },
     {
       "id": "69ff5d0832e6de6c",
-      "category": "SSC",
+      "category": "Central Govt Jobs",
       "title": "Junior Engineer Examination, 2026: Uploading of Tentative Answer Keys along with Candidates’ Response Sheet(s).",
       "posted_date": "2026-11-19",
       "source": "ssc.gov.in",
-      "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Tentative answer key of JE_2026_P_1_19112026.pdf"
+      "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Tentative answer key of JE_2026_P_1_19112026.pdf",
+      "type": "Answer Key",
+      "org": "SSC",
+      "group": "Central Govt Jobs",
+      "state": "All India",
+      "exam": "SSC JE"
     },
     {
       "id": "6710f88cb4ffba6e",
-      "category": "SSC",
+      "category": "Central Govt Jobs",
       "title": "Information regarding the city of examination and admission certificate for the candidates of Sub-Inspector in Delhi Police and Central Armed Police Forces Examination, 2025 (Paper-II)",
       "posted_date": "2026-11-18",
       "source": "ssc.gov.in",
-      "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/notice_18112026.pdf"
+      "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/notice_18112026.pdf",
+      "type": "Admit Card",
+      "org": "SSC",
+      "group": "Central Govt Jobs",
+      "state": "All India",
+      "exam": "SSC CPO (SI)"
     },
     {
       "id": "e7e03cf07b37ab4a",
-      "category": "SSC",
+      "category": "Central Govt Jobs",
       "title": "Notice of Grade 'C' Stenographers Limited Departmental Competitive Examination, 2026",
       "posted_date": "2026-11-17",
       "source": "ssc.gov.in",
-      "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_STENO-LDC_2026.pdf"
+      "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_STENO-LDC_2026.pdf",
+      "type": "Jobs",
+      "org": "SSC",
+      "group": "Central Govt Jobs",
+      "state": "All India",
+      "exam": "SSC Departmental Exams"
     },
     {
       "id": "d0f285d8b996190d",
-      "category": "SSC",
+      "category": "Central Govt Jobs",
       "title": "Important Notice - Rescheduling of PET/PST dates of some candidates of SSC Constable (GD) Examination, 2026, in case of clash with SI in DP and CAPFs Exam, 2026 (Paper-I) and SI in DP and CAPFs Exam, 2025 (Paper-II)",
       "posted_date": "2026-11-17",
       "source": "ssc.gov.in",
-      "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/noticectgd_17112026.pdf"
+      "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/noticectgd_17112026.pdf",
+      "type": "Exam Date",
+      "org": "SSC",
+      "group": "Central Govt Jobs",
+      "state": "All India",
+      "exam": "SSC GD Constable"
     },
     {
       "id": "46060f040118c8b4",
-      "category": "SSC",
+      "category": "Central Govt Jobs",
       "title": "Advisory for Candidates regarding Aadhaar Data Updates and Biometric Authentication.",
       "posted_date": "2026-11-17",
       "source": "ssc.gov.in",
-      "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/DFA_notice_17112026.pdf"
+      "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/DFA_notice_17112026.pdf",
+      "type": "Notice",
+      "org": "SSC",
+      "group": "Central Govt Jobs",
+      "state": "All India"
     },
     {
       "id": "3119eb1458a4fec7",
-      "category": "SSC",
+      "category": "Central Govt Jobs",
       "title": "Combined Higher Secondary (10+2) Level Examination, 2025 (Tier-II): Uploading of Final Answer Key(s) along with Candidates’ Response Sheet(s) and Marks of candidates",
       "posted_date": "2026-11-17",
       "source": "ssc.gov.in",
-      "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/answer_key_17112026.pdf"
+      "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/answer_key_17112026.pdf",
+      "type": "Answer Key",
+      "org": "SSC",
+      "group": "Central Govt Jobs",
+      "state": "All India",
+      "exam": "SSC CHSL"
     },
     {
       "id": "06e863b6fd216cc9",
-      "category": "Entrance Exams",
+      "category": "Defence",
       "title": "Advance Intimation of Examination City allotted to the applicants of the Rashtriya Indian Military College Entrance Examination (RIMCEE)–2026",
       "posted_date": "2026-11-17",
       "source": "nta.ac.in",
-      "link": "https://nta.ac.in/Download/Notice/Notice_20261117205801.pdf"
+      "link": "https://nta.ac.in/Download/Notice/Notice_20261117205801.pdf",
+      "type": "Admit Card",
+      "org": "NTA",
+      "group": "Defence",
+      "state": "All India",
+      "exam": "RIMC Entrance"
     },
     {
       "id": "25ae1f1b5e271874",
-      "category": "SSC",
+      "category": "Central Govt Jobs",
       "title": "Sub-Inspector in Delhi Police and CAPFs Examination, 2025: Corrigendum to PET/PST Result published on 29.10.2026",
       "posted_date": "2026-11-16",
       "source": "ssc.gov.in",
-      "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/corrigendum_16112026.pdf"
+      "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/corrigendum_16112026.pdf",
+      "type": "Result",
+      "org": "SSC",
+      "group": "Central Govt Jobs",
+      "state": "All India",
+      "exam": "SSC CPO (SI)"
     },
     {
       "id": "7df948ee7a0831c5",
-      "category": "Entrance Exams",
+      "category": "Engineering & Medical Entrance",
       "title": "Extension of Registration Dates for the National Institute of Fashion Technology Entrance Examination (NIFTEE)–2027",
       "posted_date": "2026-11-14",
       "source": "nta.ac.in",
-      "link": "https://nta.ac.in/Download/Notice/Notice_20261114165715.pdf"
+      "link": "https://nta.ac.in/Download/Notice/Notice_20261114165715.pdf",
+      "type": "Jobs",
+      "org": "NTA",
+      "group": "Engineering & Medical Entrance",
+      "state": "All India",
+      "exam": "NIFT Entrance",
+      "badge": "Date extended"
     },
     {
       "id": "3c7b5109dca38436",
-      "category": "Entrance Exams",
+      "category": "Teaching & Research",
       "title": "Inviting Online Applications for SHRESHTA (NETS) – 2027",
       "posted_date": "2026-11-14",
       "source": "nta.ac.in",
-      "link": "https://nta.ac.in/Download/Notice/Notice_20261114192445.pdf"
+      "link": "https://nta.ac.in/Download/Notice/Notice_20261114192445.pdf",
+      "type": "Jobs",
+      "org": "NTA",
+      "group": "Teaching & Research",
+      "state": "All India",
+      "exam": "SHRESHTA"
     },
     {
       "id": "5479ac89784f916d",
-      "category": "SSC",
+      "category": "Central Govt Jobs",
       "title": "Information regarding the city of examination and admission certificate for the candidates of Sub-Inspector in Delhi Police and Central Armed Police Forces Examination, 2026 (Paper-I).",
       "posted_date": "2026-11-13",
       "source": "ssc.gov.in",
-      "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/City live CPO Exam notice_13112026.pdf"
+      "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/City live CPO Exam notice_13112026.pdf",
+      "type": "Admit Card",
+      "org": "SSC",
+      "group": "Central Govt Jobs",
+      "state": "All India",
+      "exam": "SSC CPO (SI)"
     },
     {
       "id": "8ea17de4729f0057",
-      "category": "Entrance Exams",
+      "category": "Teaching & Research",
       "title": "Correction in the particulars of the online Application Form of Joint CSIR-UGC NET December 2026",
       "posted_date": "2026-11-10",
       "source": "nta.ac.in",
-      "link": "https://nta.ac.in/Download/Notice/Notice_20261110115638.pdf"
+      "link": "https://nta.ac.in/Download/Notice/Notice_20261110115638.pdf",
+      "type": "Notice",
+      "org": "NTA",
+      "group": "Teaching & Research",
+      "state": "All India",
+      "exam": "CSIR-UGC NET"
     },
     {
       "id": "cffa7bec346f5746",
-      "category": "SSC",
+      "category": "Central Govt Jobs",
       "title": "Identity Verification (IV) for the candidates shortlisted in FRTA of Combined Hindi Translators Examination, 2025 - reg.",
       "posted_date": "2026-11-07",
       "source": "ssc.gov.in",
-      "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/CHT 2025 FRTA notice 07112026.pdf"
+      "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/CHT 2025 FRTA notice 07112026.pdf",
+      "type": "Result",
+      "org": "SSC",
+      "group": "Central Govt Jobs",
+      "state": "All India",
+      "exam": "SSC Hindi Translator"
     },
     {
       "id": "70738428a2d1f2a7",
-      "category": "Entrance Exams",
+      "category": "Defence",
       "title": "Corrigendum regarding revision/change in the syllabus of Social Science for Class IX of the Rashtriya Military Schools (RMS) Examination - reg.",
       "posted_date": "2026-11-07",
       "source": "nta.ac.in",
-      "link": "https://nta.ac.in/Download/Notice/Notice_20261107122142.pdf"
+      "link": "https://nta.ac.in/Download/Notice/Notice_20261107122142.pdf",
+      "type": "Notice",
+      "org": "NTA",
+      "group": "Defence",
+      "state": "All India",
+      "exam": "Military School (RMS CET)"
     },
     {
       "id": "b828df5fa1d170e5",
-      "category": "SSC",
+      "category": "Central Govt Jobs",
       "title": "Information regarding city of examination and Admit Card for the candidates of CGEPT-01/27 and 02/27 batches",
       "posted_date": "2026-11-06",
       "source": "ssc.gov.in",
-      "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Englishnotice_06112026.pdf"
+      "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Englishnotice_06112026.pdf",
+      "type": "Admit Card",
+      "org": "SSC",
+      "group": "Central Govt Jobs",
+      "state": "All India",
+      "exam": "SSC Departmental Exams"
     },
     {
       "id": "a42fd218f82e23af",
-      "category": "Entrance Exams",
+      "category": "Defence",
       "title": "Opening of the online registration portal for submission of Online Application Form for Common Entrance Examination for Army Cadet College-January 2027",
       "posted_date": "2026-11-06",
       "source": "nta.ac.in",
-      "link": "https://nta.ac.in/Download/Notice/Notice_20261106205348.pdf"
+      "link": "https://nta.ac.in/Download/Notice/Notice_20261106205348.pdf",
+      "type": "Jobs",
+      "org": "NTA",
+      "group": "Defence",
+      "state": "All India",
+      "exam": "Army Cadet College"
     },
     {
       "id": "64e4b3ec8be21fca",
-      "category": "Entrance Exams",
+      "category": "Teaching & Research",
       "title": "Correction in the particulars of the Online Application Form of Study Webs of Active Learning for Young Aspiring Minds (SWAYAM) July 2026 Semester Exam",
       "posted_date": "2026-11-06",
       "source": "nta.ac.in",
-      "link": "https://nta.ac.in/Download/Notice/Notice_20261106103320.pdf"
+      "link": "https://nta.ac.in/Download/Notice/Notice_20261106103320.pdf",
+      "type": "Notice",
+      "org": "NTA",
+      "group": "Teaching & Research",
+      "state": "All India",
+      "exam": "SWAYAM"
     },
     {
       "id": "d29b61c403616786",
-      "category": "SSC",
+      "category": "Central Govt Jobs",
       "title": "Combined Hindi Translators Examination, 2025 - Declaration of First Round of Tentative Allocation (FRTA)",
       "posted_date": "2026-11-05",
       "source": "ssc.gov.in",
-      "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/writeup_05112026.pdf"
+      "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/writeup_05112026.pdf",
+      "type": "Notice",
+      "org": "SSC",
+      "group": "Central Govt Jobs",
+      "state": "All India",
+      "exam": "SSC Hindi Translator"
     },
     {
       "id": "53ae8e6c217df972",
-      "category": "Entrance Exams",
+      "category": "Teaching & Research",
       "title": "Public Notice for Extension of Last Date for Submission of Online Application Form for Joint CSIR-UGC NET December 2026",
       "posted_date": "2026-11-05",
       "source": "nta.ac.in",
-      "link": "https://nta.ac.in/Download/Notice/Notice_20261105175642.pdf"
+      "link": "https://nta.ac.in/Download/Notice/Notice_20261105175642.pdf",
+      "type": "Jobs",
+      "org": "NTA",
+      "group": "Teaching & Research",
+      "state": "All India",
+      "exam": "CSIR-UGC NET",
+      "badge": "Date extended"
     },
     {
       "id": "47371411bbbad736",
-      "category": "SSC",
+      "category": "Central Govt Jobs",
       "title": "Engagement of retired Central Government Officer as Consultant in Staff Selection Commission (HQ)",
       "posted_date": "2026-11-04",
       "source": "ssc.gov.in",
-      "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/circular_04112026.pdf"
+      "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/circular_04112026.pdf",
+      "type": "Jobs",
+      "org": "SSC",
+      "group": "Central Govt Jobs",
+      "state": "All India"
     },
     {
       "id": "308906a2cc26d37d",
-      "category": "SSC",
+      "category": "Central Govt Jobs",
       "title": "Combined Graduate Level Examination, 2026 (Tier-I):Uploading of Candidate’s Response Sheet(s) along with Tentative Answer Keys and inviting challenges thereon",
       "posted_date": "2026-11-04",
       "source": "ssc.gov.in",
-      "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/writeup_04112026.pdf"
+      "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/writeup_04112026.pdf",
+      "type": "Answer Key",
+      "org": "SSC",
+      "group": "Central Govt Jobs",
+      "state": "All India",
+      "exam": "SSC CGL"
     },
     {
       "id": "e769a00e64a0efee",
-      "category": "Entrance Exams",
+      "category": "Engineering & Medical Entrance",
       "title": "Corrigendum to Office Memorandum F.No. NTA/OM/D/88/2026-ED-II dated 17.09.2026 regarding the procedure for issuance of Duplicate Scorecard",
       "posted_date": "2026-11-03",
       "source": "nta.ac.in",
-      "link": "https://nta.ac.in/Download/Notice/Notice_20261103113641.pdf"
+      "link": "https://nta.ac.in/Download/Notice/Notice_20261103113641.pdf",
+      "type": "Notice",
+      "org": "NTA",
+      "group": "Engineering & Medical Entrance",
+      "state": "All India"
     },
     {
       "id": "c546910b76445c0d",
-      "category": "Entrance Exams",
+      "category": "Defence",
       "title": "Inviting Online Application for All India Sainik Schools Entrance Examination(AISSEE)- 2027 reg.",
       "posted_date": "2026-11-03",
       "source": "nta.ac.in",
-      "link": "https://nta.ac.in/Download/Notice/Notice_20261103151121.PDF"
+      "link": "https://nta.ac.in/Download/Notice/Notice_20261103151121.PDF",
+      "type": "Jobs",
+      "org": "NTA",
+      "group": "Defence",
+      "state": "All India",
+      "exam": "Sainik School (AISSEE)"
     },
     {
       "id": "1a771b29ab46430a",
-      "category": "SSC",
+      "category": "Central Govt Jobs",
       "title": "Constable (GD) in Central Armed Police Forces (CAPFs) and SSF, and Rifleman (GD) in Assam Rifles Examination, 2026: Uploading of Final Answer Keys along with Question Papers cum Response Sheets and Marks of Computer Based Examination(CBE)",
       "posted_date": "2026-11-03",
       "source": "ssc.gov.in",
-      "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/writeup_03112026.pdf"
+      "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/writeup_03112026.pdf",
+      "type": "Answer Key",
+      "org": "SSC",
+      "group": "Central Govt Jobs",
+      "state": "All India",
+      "exam": "SSC GD Constable"
     },
     {
       "id": "b2752882e3c26065",
-      "category": "Entrance Exams",
+      "category": "Teaching & Research",
       "title": "Public Notice regarding Correction in particulars of the Online Application Form for UGC-NET December 2026",
       "posted_date": "2026-11-02",
       "source": "nta.ac.in",
-      "link": "https://nta.ac.in/Download/Notice/Notice_20261102150155.pdf"
+      "link": "https://nta.ac.in/Download/Notice/Notice_20261102150155.pdf",
+      "type": "Notice",
+      "org": "NTA",
+      "group": "Teaching & Research",
+      "state": "All India",
+      "exam": "UGC-NET"
     },
     {
       "id": "114e18ccb0a4dad4",
-      "category": "SSC",
+      "category": "Central Govt Jobs",
       "title": "Important Notice-Dates of CGEPT, 2027, Annual Skill Test, 2025 and SI in DP and CAPFs, Exam, 2026",
       "posted_date": "2026-11-02",
       "source": "ssc.gov.in",
-      "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Exams_notice_02112026.pdf"
+      "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Exams_notice_02112026.pdf",
+      "type": "Exam Date",
+      "org": "SSC",
+      "group": "Central Govt Jobs",
+      "state": "All India",
+      "exam": "SSC Departmental Exams"
     },
     {
       "id": "ebf2acac040f380c",
-      "category": "Entrance Exams",
+      "category": "Teaching & Research",
       "title": "Extension of Last Date for Successful Transaction of Examination Fee for UGC-NET December 2026 Examination – Reg.",
       "posted_date": "2026-11-01",
       "source": "nta.ac.in",
-      "link": "https://nta.ac.in/Download/Notice/Notice_20261101103301.pdf"
+      "link": "https://nta.ac.in/Download/Notice/Notice_20261101103301.pdf",
+      "type": "Jobs",
+      "org": "NTA",
+      "group": "Teaching & Research",
+      "state": "All India",
+      "exam": "UGC-NET",
+      "badge": "Date extended"
     },
     {
       "id": "6e58abfc67b41b97",
-      "category": "Entrance Exams",
+      "category": "Teaching & Research",
       "title": "Extension of Registration Dates of Study Webs of Active Learning for Young Aspiring Minds (SWAYAM) July 2026 Semester Exam reg.",
       "posted_date": "2026-10-31",
       "source": "nta.ac.in",
-      "link": "https://nta.ac.in/Download/Notice/Notice_20261031153254.pdf"
+      "link": "https://nta.ac.in/Download/Notice/Notice_20261031153254.pdf",
+      "type": "Jobs",
+      "org": "NTA",
+      "group": "Teaching & Research",
+      "state": "All India",
+      "exam": "SWAYAM",
+      "badge": "Date extended"
     },
     {
       "id": "c4d9d7e159739324",
-      "category": "Entrance Exams",
+      "category": "Engineering & Medical Entrance",
       "title": "Clarification regarding submission of a fresh Online Application Form for JEE (Main) – 2027 (Session 1)",
       "posted_date": "2026-10-30",
       "source": "nta.ac.in",
-      "link": "https://nta.ac.in/Download/Notice/Notice_20261030202143.pdf"
+      "link": "https://nta.ac.in/Download/Notice/Notice_20261030202143.pdf",
+      "type": "Notice",
+      "org": "NTA",
+      "group": "Engineering & Medical Entrance",
+      "state": "All India",
+      "exam": "JEE Main"
     },
     {
       "id": "c01859dc89b8d97d",
-      "category": "SSC",
+      "category": "Central Govt Jobs",
       "title": "Sub-Inspector in Delhi Police and Central Armed Police Forces Examination, 2025: Declaration of result of PET/PST to shortlist candidates for appearing in Paper-II.",
       "posted_date": "2026-10-29",
       "source": "ssc.gov.in",
-      "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/writeup_29102026.pdf"
+      "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/writeup_29102026.pdf",
+      "type": "Result",
+      "org": "SSC",
+      "group": "Central Govt Jobs",
+      "state": "All India",
+      "exam": "SSC CPO (SI)"
     },
     {
       "id": "489d2bb206bd3da6",
-      "category": "Entrance Exams",
+      "category": "Engineering & Medical Entrance",
       "title": "Advisory and Instructions regarding registration process for Joint Entrance Examination (Main) – 2027 (Session 1)",
       "posted_date": "2026-10-28",
       "source": "nta.ac.in",
-      "link": "https://nta.ac.in/Download/Notice/Notice_20261028220547.pdf"
+      "link": "https://nta.ac.in/Download/Notice/Notice_20261028220547.pdf",
+      "type": "Notice",
+      "org": "NTA",
+      "group": "Engineering & Medical Entrance",
+      "state": "All India",
+      "exam": "JEE Main"
     },
     {
       "id": "7efadb2ce88f9892",
-      "category": "Entrance Exams",
+      "category": "Defence",
       "title": "Correction in Particulars of the Online Application Form of Rashtriya Military School Common Entrance Test (RMS CET) 2026 -Reg.",
       "posted_date": "2026-10-27",
       "source": "nta.ac.in",
-      "link": "https://nta.ac.in/Download/Notice/Notice_20261027133408.pdf"
+      "link": "https://nta.ac.in/Download/Notice/Notice_20261027133408.pdf",
+      "type": "Notice",
+      "org": "NTA",
+      "group": "Defence",
+      "state": "All India",
+      "exam": "Military School (RMS CET)"
     },
     {
       "id": "0d9909519bfbee08",
-      "category": "Entrance Exams",
+      "category": "Teaching & Research",
       "title": "Extension of Last Date for Submission of Online Application Form for UGC-NET December 2026 Examination – Reg.",
       "posted_date": "2026-10-27",
       "source": "nta.ac.in",
-      "link": "https://nta.ac.in/Download/Notice/Notice_20261027235155.pdf"
+      "link": "https://nta.ac.in/Download/Notice/Notice_20261027235155.pdf",
+      "type": "Jobs",
+      "org": "NTA",
+      "group": "Teaching & Research",
+      "state": "All India",
+      "exam": "UGC-NET",
+      "badge": "Date extended"
     },
     {
       "id": "d5d485e44b319ba3",
-      "category": "Entrance Exams",
+      "category": "Engineering & Medical Entrance",
       "title": "Revised Examination Calender-Reg",
       "posted_date": "2026-10-26",
       "source": "nta.ac.in",
-      "link": "https://nta.ac.in/Download/Notice/Notice_20261026114247.pdf"
+      "link": "https://nta.ac.in/Download/Notice/Notice_20261026114247.pdf",
+      "type": "Exam Date",
+      "org": "NTA",
+      "group": "Engineering & Medical Entrance",
+      "state": "All India"
     },
     {
       "id": "1d962a50562e7822",
-      "category": "SSC",
+      "category": "Central Govt Jobs",
       "title": "Important Notice - Revised dates for Junior Engineer Examination, 2026 and Sub-Inspector in Delhi Police and Central Armed Police Forces Examination, 2026.",
       "posted_date": "2026-10-26",
       "source": "ssc.gov.in",
-      "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Important notice_revised_dated_26_10_2026.pdf"
+      "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Important notice_revised_dated_26_10_2026.pdf",
+      "type": "Exam Date",
+      "org": "SSC",
+      "group": "Central Govt Jobs",
+      "state": "All India",
+      "exam": "SSC CPO (SI)"
     },
     {
       "id": "258c22704ded8460",
-      "category": "Entrance Exams",
+      "category": "Engineering & Medical Entrance",
       "title": "Inviting Online Application form for the Joint Entrance Examination (JEE)-2027 (Session 1) – Reg.",
       "posted_date": "2026-10-24",
       "source": "nta.ac.in",
-      "link": "https://nta.ac.in/Download/Notice/Notice_20261024220013.pdf"
+      "link": "https://nta.ac.in/Download/Notice/Notice_20261024220013.pdf",
+      "type": "Jobs",
+      "org": "NTA",
+      "group": "Engineering & Medical Entrance",
+      "state": "All India",
+      "exam": "JEE Main"
     },
     {
       "id": "71af6cde6ae90636",
-      "category": "SSC",
+      "category": "Central Govt Jobs",
       "title": "Tentative Vacancy of Grade 'C' Stenographers Limited Departmental Competitive Examination, 2025",
       "posted_date": "2026-10-23",
       "source": "ssc.gov.in",
-      "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/tentative_vacancies_24102026.pdf"
+      "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/tentative_vacancies_24102026.pdf",
+      "type": "Notice",
+      "org": "SSC",
+      "group": "Central Govt Jobs",
+      "state": "All India",
+      "exam": "SSC Departmental Exams"
     },
     {
       "id": "59c54e7d8b43476f",
-      "category": "SSC",
+      "category": "Central Govt Jobs",
       "title": "Information regarding the city of examination and Admission Certificate for the candidates of Junior Engineer Examination, 2026 (Computer Based Examination) Paper-I",
       "posted_date": "2026-10-23",
       "source": "ssc.gov.in",
-      "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/JE_2026_City_Live_Notice_23102026.pdf"
+      "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/JE_2026_City_Live_Notice_23102026.pdf",
+      "type": "Admit Card",
+      "org": "SSC",
+      "group": "Central Govt Jobs",
+      "state": "All India",
+      "exam": "SSC JE"
     },
     {
       "id": "09f72e7bd54991f0",
-      "category": "SSC",
+      "category": "Central Govt Jobs",
       "title": "Constable (GD) in Central Armed Police Forces (CAPFs) and SSF, and Rifleman (GD) in Assam Rifles Examination, 2026– Information regarding status of categories of shortlisted candidates",
       "posted_date": "2026-10-23",
       "source": "ssc.gov.in",
-      "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/writeup_23102026.pdf"
+      "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/writeup_23102026.pdf",
+      "type": "Result",
+      "org": "SSC",
+      "group": "Central Govt Jobs",
+      "state": "All India",
+      "exam": "SSC GD Constable"
     },
     {
       "id": "3b5bfd572772359b",
-      "category": "Entrance Exams",
+      "category": "Engineering & Medical Entrance",
       "title": "Inviting Online Applications for the National Institute of Fashion Technology Entrance Examination (NIFTEE)–2027 for Admissions to UG, PG, NLEA, Artisans and Ph.D. Programmes-reg.",
       "posted_date": "2026-10-16",
       "source": "nta.ac.in",
-      "link": "https://nta.ac.in/Download/Notice/Notice_20261016183525.pdf"
+      "link": "https://nta.ac.in/Download/Notice/Notice_20261016183525.pdf",
+      "type": "Jobs",
+      "org": "NTA",
+      "group": "Engineering & Medical Entrance",
+      "state": "All India",
+      "exam": "NIFT Entrance"
     },
     {
       "id": "ed4105556672b678",
-      "category": "SSC",
+      "category": "Central Govt Jobs",
       "title": "Constable (GD) in Central Armed Police Forces (CAPFs) and SSF, and Rifleman (GD) in Assam Rifles Examination, 2026– Shortlisting of candidates to appear in Physical Efficiency Test (PET)/Physical Standard Test (PST)",
       "posted_date": "2026-10-12",
       "source": "ssc.gov.in",
-      "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/writeup_12102026.pdf"
+      "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/writeup_12102026.pdf",
+      "type": "Result",
+      "org": "SSC",
+      "group": "Central Govt Jobs",
+      "state": "All India",
+      "exam": "SSC GD Constable"
     },
     {
       "id": "dd87fb6a2927acca",
-      "category": "SSC",
+      "category": "Central Govt Jobs",
       "title": "Phase-XIV/2026/Selection Posts Examination - Uploading of Candidate’s Response Sheet(s) along with Tentative Answer Keys and inviting challenges thereon",
       "posted_date": "2026-10-09",
       "source": "ssc.gov.in",
-      "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/writeup_rhq.pdf"
+      "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/writeup_rhq.pdf",
+      "type": "Answer Key",
+      "org": "SSC",
+      "group": "Central Govt Jobs",
+      "state": "All India",
+      "exam": "SSC Selection Posts"
     },
     {
       "id": "6d77d24210da6413",
-      "category": "Entrance Exams",
+      "category": "Teaching & Research",
       "title": "Inviting Online Application Form for Study Webs of Active Learning for Young Aspiring Minds [SWAYAM-2026 (July Semester)] -reg.",
       "posted_date": "2026-10-09",
       "source": "nta.ac.in",
-      "link": "https://nta.ac.in/Download/Notice/Notice_20261009123259.pdf"
+      "link": "https://nta.ac.in/Download/Notice/Notice_20261009123259.pdf",
+      "type": "Jobs",
+      "org": "NTA",
+      "group": "Teaching & Research",
+      "state": "All India",
+      "exam": "SWAYAM"
     },
     {
       "id": "fb0e90036ae17e72",
-      "category": "Entrance Exams",
+      "category": "Teaching & Research",
       "title": "Opening of the online registration portal for submission of Online Application Form for UGC-NET December 2026 examination – reg",
       "posted_date": "2026-10-08",
       "source": "nta.ac.in",
-      "link": "https://nta.ac.in/Download/Notice/Notice_20261008212430.pdf"
+      "link": "https://nta.ac.in/Download/Notice/Notice_20261008212430.pdf",
+      "type": "Jobs",
+      "org": "NTA",
+      "group": "Teaching & Research",
+      "state": "All India",
+      "exam": "UGC-NET"
     },
     {
       "id": "df72fa1e0d73b3f8",
-      "category": "SSC",
+      "category": "Central Govt Jobs",
       "title": "Tentative Vacancies of Junior Engineer Examination, 2026.",
       "posted_date": "2026-10-08",
       "source": "ssc.gov.in",
-      "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/JE_Tentative_Vacancy_08102026.pdf"
+      "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/JE_Tentative_Vacancy_08102026.pdf",
+      "type": "Notice",
+      "org": "SSC",
+      "group": "Central Govt Jobs",
+      "state": "All India",
+      "exam": "SSC JE"
     },
     {
       "id": "2888db7b8b83e445",
-      "category": "Entrance Exams",
+      "category": "Teaching & Research",
       "title": "Inviting Online Application for Joint CSIR UGC-NET December 2026",
       "posted_date": "2026-10-08",
       "source": "nta.ac.in",
-      "link": "https://nta.ac.in/Download/Notice/Notice_20261008083141.pdf"
+      "link": "https://nta.ac.in/Download/Notice/Notice_20261008083141.pdf",
+      "type": "Jobs",
+      "org": "NTA",
+      "group": "Teaching & Research",
+      "state": "All India",
+      "exam": "CSIR-UGC NET"
     },
     {
       "id": "9c0f447c98a95f89",
-      "category": "SSC",
+      "category": "Central Govt Jobs",
       "title": "Combined Higher Secondary (10+2) Level Examination, 2025: Declaration of Final Result",
       "posted_date": "2026-10-07",
       "source": "ssc.gov.in",
-      "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/writeup_final_chsl_2025_07102026.pdf"
+      "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/writeup_final_chsl_2025_07102026.pdf",
+      "type": "Result",
+      "org": "SSC",
+      "group": "Central Govt Jobs",
+      "state": "All India",
+      "exam": "SSC CHSL"
     },
     {
       "id": "786d65e6e3e9350e",
-      "category": "Entrance Exams",
+      "category": "Defence",
       "title": "Correction in Particulars of the Online Application Form of Rashtriya Indian Military College Entrance Examination (RIMCEE)",
       "posted_date": "2026-10-07",
       "source": "nta.ac.in",
-      "link": "https://nta.ac.in/Download/Notice/Notice_20261007203421.pdf"
+      "link": "https://nta.ac.in/Download/Notice/Notice_20261007203421.pdf",
+      "type": "Notice",
+      "org": "NTA",
+      "group": "Defence",
+      "state": "All India",
+      "exam": "RIMC Entrance"
     },
     {
       "id": "6de3f74f7f985306",
-      "category": "Entrance Exams",
+      "category": "Central Govt Jobs",
       "title": "Vacancy Notification for Librarian - Administration",
       "posted_date": "2026-10-07",
       "source": "nta.ac.in",
-      "link": "https://nta.ac.in/Download/Notice/Notice_20261007204855.pdf"
+      "link": "https://nta.ac.in/Download/Notice/Notice_20261007204855.pdf",
+      "type": "Jobs",
+      "org": "NTA",
+      "group": "Central Govt Jobs",
+      "state": "All India",
+      "exam": "NTA Recruitment"
     },
     {
       "id": "0e608313c7d12890",
-      "category": "SSC",
+      "category": "Central Govt Jobs",
       "title": "Stenographer Grade 'C' and 'D' Examination, 2025: Uploading Marks of CBE and Skill Test",
       "posted_date": "2026-10-07",
       "source": "ssc.gov.in",
-      "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Final_Marks_Writeup_07102026.pdf"
+      "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Final_Marks_Writeup_07102026.pdf",
+      "type": "Result",
+      "org": "SSC",
+      "group": "Central Govt Jobs",
+      "state": "All India",
+      "exam": "SSC Stenographer"
     },
     {
       "id": "0b87fe74adc8e1fe",
-      "category": "SSC",
+      "category": "Central Govt Jobs",
       "title": "Multi Tasking (Non-Technical) Staff, and Havaldar (CBIC and CBN) Examination, 2025: Declaration of additional result of Computer Based Examination to shortlist candidates for PET/ PST for the post of Havaldar.",
       "posted_date": "2026-10-07",
       "source": "ssc.gov.in",
-      "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/writeup_07102026.pdf"
+      "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/writeup_07102026.pdf",
+      "type": "Result",
+      "org": "SSC",
+      "group": "Central Govt Jobs",
+      "state": "All India",
+      "exam": "SSC MTS"
     },
     {
       "id": "e1736e337657f618",
-      "category": "SSC",
+      "category": "Central Govt Jobs",
       "title": "NOTIFICATION FOR RECRUITMENT OF ENROLLED PERSONS IN THE INDIAN COAST GUARD THROUGH COAST GUARD ENROLLED PERSONS TEST (CGEPT) –BATCHES 01/2027 and 02/2027",
       "posted_date": "2026-10-06",
       "source": "ssc.gov.in",
-      "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/advertisement_06102026.pdf"
+      "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/advertisement_06102026.pdf",
+      "type": "Jobs",
+      "org": "SSC",
+      "group": "Central Govt Jobs",
+      "state": "All India",
+      "exam": "SSC Departmental Exams"
     },
     {
       "id": "26e13528fe2909d4",
-      "category": "Entrance Exams",
+      "category": "Teaching & Research",
       "title": "Declaration of the results of the National Initiative for Technical Teachers Training (NITTT) Examination held in July - August 2026-reg",
       "posted_date": "2026-10-05",
       "source": "nta.ac.in",
-      "link": "https://nta.ac.in/Download/Notice/Notice_20261005203634.pdf"
+      "link": "https://nta.ac.in/Download/Notice/Notice_20261005203634.pdf",
+      "type": "Result",
+      "org": "NTA",
+      "group": "Teaching & Research",
+      "state": "All India",
+      "exam": "NITTT"
     },
     {
       "id": "c233e85be3139964",
-      "category": "SSC",
+      "category": "Central Govt Jobs",
       "title": "Cancellation Notice for the post of 'Junior Technical Officer', Post Code KK13526, advertised under Selection Posts Examination, Phase-XIV/2026",
       "posted_date": "2026-10-01",
       "source": "ssc.gov.in",
-      "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_KK13526_01102026.pdf"
+      "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_KK13526_01102026.pdf",
+      "type": "Notice",
+      "org": "SSC",
+      "group": "Central Govt Jobs",
+      "state": "All India",
+      "exam": "SSC Selection Posts"
     },
     {
       "id": "7268ac12d7e0bbcb",
-      "category": "SSC",
+      "category": "Central Govt Jobs",
       "title": "Cancellation Notice for the post of 'Agriculture Assistant', Post Code KK11426, advertised under Selection Posts Examination, Phase-XIV/2026",
       "posted_date": "2026-10-01",
       "source": "ssc.gov.in",
-      "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_KK11426_01102026.pdf"
+      "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_KK11426_01102026.pdf",
+      "type": "Notice",
+      "org": "SSC",
+      "group": "Central Govt Jobs",
+      "state": "All India",
+      "exam": "SSC Selection Posts"
     },
     {
       "id": "2e1bb873c16fb12a",
-      "category": "SSC",
+      "category": "Central Govt Jobs",
       "title": "Important Notice - Schedule of Examinations",
       "posted_date": "2026-10-01",
       "source": "ssc.gov.in",
-      "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_01102026.pdf"
+      "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_01102026.pdf",
+      "type": "Exam Date",
+      "org": "SSC",
+      "group": "Central Govt Jobs",
+      "state": "All India"
     },
     {
       "id": "91870fd5a7ea943b",
-      "category": "Entrance Exams",
+      "category": "Teaching & Research",
       "title": "Issuance of Certificates for Joint CSIR-UGC NET June 2026, Examination.",
       "posted_date": "2026-09-25",
       "source": "nta.ac.in",
-      "link": "https://nta.ac.in/Download/Notice/Notice_20260925215817.pdf"
+      "link": "https://nta.ac.in/Download/Notice/Notice_20260925215817.pdf",
+      "type": "Notice",
+      "org": "NTA",
+      "group": "Teaching & Research",
+      "state": "All India",
+      "exam": "CSIR-UGC NET"
     },
     {
       "id": "44064588fc068de7",
-      "category": "SSC",
+      "category": "Central Govt Jobs",
       "title": "Important Notice- Grade 'C' Stenographers Limited Departmental Competitive Examination, 2025",
       "posted_date": "2026-09-25",
       "source": "ssc.gov.in",
-      "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/notice_25092026.pdf"
+      "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/notice_25092026.pdf",
+      "type": "Notice",
+      "org": "SSC",
+      "group": "Central Govt Jobs",
+      "state": "All India",
+      "exam": "SSC Departmental Exams"
     },
     {
       "id": "f365bc77a859b149",
-      "category": "SSC",
+      "category": "Central Govt Jobs",
       "title": "Tentative Vacancy of Combined Graduate Level Examination, 2026 as on 24.09.2026",
       "posted_date": "2026-09-24",
       "source": "ssc.gov.in",
-      "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Tentative_vacancy_CGLE2026_24092026.pdf"
+      "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Tentative_vacancy_CGLE2026_24092026.pdf",
+      "type": "Notice",
+      "org": "SSC",
+      "group": "Central Govt Jobs",
+      "state": "All India",
+      "exam": "SSC CGL"
     },
     {
       "id": "ad142a3cd2df2992",
-      "category": "Entrance Exams",
+      "category": "Defence",
       "title": "Inviting Online Application Form for Rashtriya Military School Common Entrance Test (RMS CET) - 2026",
       "posted_date": "2026-09-24",
       "source": "nta.ac.in",
-      "link": "https://nta.ac.in/Download/Notice/Notice_20260924163325.pdf"
+      "link": "https://nta.ac.in/Download/Notice/Notice_20260924163325.pdf",
+      "type": "Jobs",
+      "org": "NTA",
+      "group": "Defence",
+      "state": "All India",
+      "exam": "Military School (RMS CET)"
     },
     {
       "id": "5b6ae294b971fe75",
-      "category": "Entrance Exams",
+      "category": "Teaching & Research",
       "title": "Public Notice regarding Issuance of e-Certificates for UGC-NET June 2026 Examination",
       "posted_date": "2026-09-24",
       "source": "nta.ac.in",
-      "link": "https://nta.ac.in/Download/Notice/Notice_20260924172919.pdf"
+      "link": "https://nta.ac.in/Download/Notice/Notice_20260924172919.pdf",
+      "type": "Notice",
+      "org": "NTA",
+      "group": "Teaching & Research",
+      "state": "All India",
+      "exam": "UGC-NET"
     },
     {
       "id": "fbd6374c6758e0ba",
-      "category": "SSC",
+      "category": "Central Govt Jobs",
       "title": "Stenographer Grade C and D Examination 2026, Addendum: Mandatory use of Mangal Font in Hindi Typing/Skill Test for Stenographer Grade ‘C’ and ‘D’ Examination-2026",
       "posted_date": "2026-09-23",
       "source": "ssc.gov.in",
-      "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/addendum_23092026.pdf"
+      "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/addendum_23092026.pdf",
+      "type": "Notice",
+      "org": "SSC",
+      "group": "Central Govt Jobs",
+      "state": "All India",
+      "exam": "SSC Stenographer"
     },
     {
       "id": "d1b5fdd30046a58a",
-      "category": "SSC",
+      "category": "Central Govt Jobs",
       "title": "Stenographer Grade C and D Examination 2026 : Uploading of Tentative Answer Keys along with Candidates’ Response Sheet(s) and inviting challenges thereon",
       "posted_date": "2026-09-23",
       "source": "ssc.gov.in",
-      "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Approved_WriteUp_23092026.pdf"
+      "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Approved_WriteUp_23092026.pdf",
+      "type": "Answer Key",
+      "org": "SSC",
+      "group": "Central Govt Jobs",
+      "state": "All India",
+      "exam": "SSC Stenographer"
     },
     {
       "id": "fcf8adc47e146083",
-      "category": "SSC",
+      "category": "Central Govt Jobs",
       "title": "Information regarding the city of examination and Admission Certificate for the candidates of Combined Graduate level Examination, 2026 (Tier-I)",
       "posted_date": "2026-09-21",
       "source": "ssc.gov.in",
-      "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/cgle_2026_city_live_21092026.pdf"
+      "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/cgle_2026_city_live_21092026.pdf",
+      "type": "Admit Card",
+      "org": "SSC",
+      "group": "Central Govt Jobs",
+      "state": "All India",
+      "exam": "SSC CGL"
     },
     {
       "id": "df7df6d9205e239e",
-      "category": "SSC",
+      "category": "Central Govt Jobs",
       "title": "Combined Hindi Translators Examination, 2026: Uploading of Tentative Answer Key(s) along with Candidates’ Response Sheet(s)",
       "posted_date": "2026-09-21",
       "source": "ssc.gov.in",
-      "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/writeup_21092026.pdf"
+      "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/writeup_21092026.pdf",
+      "type": "Answer Key",
+      "org": "SSC",
+      "group": "Central Govt Jobs",
+      "state": "All India",
+      "exam": "SSC Hindi Translator"
     },
     {
       "id": "1a2aa29de6797d4a",
-      "category": "Entrance Exams",
+      "category": "Engineering & Medical Entrance",
       "title": "Affidavit filed on behalf of the Union of India before the Hon’ble Supreme Court of India, on 16th September in the matter relating to W.P. no. 651/2026 published in compliance with the Hon’ble Supreme Court’s Order dated 18.09.2026",
       "posted_date": "2026-09-21",
       "source": "nta.ac.in",
-      "link": "https://nta.ac.in/Download/Notice/Notice_20260921194816.pdf"
+      "link": "https://nta.ac.in/Download/Notice/Notice_20260921194816.pdf",
+      "type": "Notice",
+      "org": "NTA",
+      "group": "Engineering & Medical Entrance",
+      "state": "All India"
     },
     {
       "id": "efce94a005e59800",
-      "category": "Entrance Exams",
+      "category": "Engineering & Medical Entrance",
       "title": "Declaration of Results NTA Scores of All India Ayush Post Graduate Entrance Test (AIAPGET) –2026 – reg.",
       "posted_date": "2026-09-18",
       "source": "nta.ac.in",
-      "link": "https://nta.ac.in/Download/Notice/Notice_20260918193820.pdf"
+      "link": "https://nta.ac.in/Download/Notice/Notice_20260918193820.pdf",
+      "type": "Result",
+      "org": "NTA",
+      "group": "Engineering & Medical Entrance",
+      "state": "All India",
+      "exam": "AIAPGET"
     },
     {
       "id": "94d6614bf038ed65",
-      "category": "Entrance Exams",
+      "category": "Teaching & Research",
       "title": "Declaration of results of UGC-NET June 2026 Exam conducted on 09th and 10th September 2026 for English, Commerce and Sociology-reg.",
       "posted_date": "2026-09-18",
       "source": "nta.ac.in",
-      "link": "https://nta.ac.in/Download/Notice/Notice_20260918000302.pdf"
+      "link": "https://nta.ac.in/Download/Notice/Notice_20260918000302.pdf",
+      "type": "Result",
+      "org": "NTA",
+      "group": "Teaching & Research",
+      "state": "All India",
+      "exam": "UGC-NET"
     },
     {
       "id": "408f82c69e5d944e",
-      "category": "Entrance Exams",
+      "category": "Engineering & Medical Entrance",
       "title": "Display of Final Answer Keys of All India Ayush Post Graduate",
       "posted_date": "2026-09-18",
       "source": "nta.ac.in",
-      "link": "https://nta.ac.in/Download/Notice/Notice_20260918174205.pdf"
+      "link": "https://nta.ac.in/Download/Notice/Notice_20260918174205.pdf",
+      "type": "Answer Key",
+      "org": "NTA",
+      "group": "Engineering & Medical Entrance",
+      "state": "All India",
+      "exam": "AIAPGET"
     },
     {
       "id": "f3baf08b061ed954",
-      "category": "Entrance Exams",
+      "category": "Teaching & Research",
       "title": "Announcement of Date(s) for Study Webs of Active Learning for Young Aspiring Minds (SWAYAM) (July 2026 Semester) Exam-reg.",
       "posted_date": "2026-09-17",
       "source": "nta.ac.in",
-      "link": "https://nta.ac.in/Download/Notice/Notice_20260917165604.pdf"
+      "link": "https://nta.ac.in/Download/Notice/Notice_20260917165604.pdf",
+      "type": "Exam Date",
+      "org": "NTA",
+      "group": "Teaching & Research",
+      "state": "All India",
+      "exam": "SWAYAM"
     },
     {
       "id": "c481f715ef5c1bff",
-      "category": "Entrance Exams",
+      "category": "Teaching & Research",
       "title": "Display of Final Answer Keys of UGC-NET June 2026 Exam conducted on 09th and 10th September 2026 for English, Commerce and Sociology – reg.",
       "posted_date": "2026-09-17",
       "source": "nta.ac.in",
-      "link": "https://nta.ac.in/Download/Notice/Notice_20260917231934.pdf"
+      "link": "https://nta.ac.in/Download/Notice/Notice_20260917231934.pdf",
+      "type": "Answer Key",
+      "org": "NTA",
+      "group": "Teaching & Research",
+      "state": "All India",
+      "exam": "UGC-NET"
     },
     {
       "id": "7b720449b50e0b1d",
-      "category": "Entrance Exams",
+      "category": "Teaching & Research",
       "title": "UGC-NET Exam June-2026, (3) Subjects Category Wise Cut off Marks",
       "posted_date": "2026-09-17",
       "source": "nta.ac.in",
-      "link": "https://nta.ac.in/Download/Notice/Notice_20260917235839.pdf"
+      "link": "https://nta.ac.in/Download/Notice/Notice_20260917235839.pdf",
+      "type": "Result",
+      "org": "NTA",
+      "group": "Teaching & Research",
+      "state": "All India",
+      "exam": "UGC-NET"
     },
     {
       "id": "39a583f799b574e0",
-      "category": "Entrance Exams",
+      "category": "Engineering & Medical Entrance",
       "title": "Procedure for Issuance of Duplicate Score Card-reg.",
       "posted_date": "2026-09-17",
       "source": "nta.ac.in",
-      "link": "https://nta.ac.in/Download/Notice/Notice_20260917191931.pdf"
+      "link": "https://nta.ac.in/Download/Notice/Notice_20260917191931.pdf",
+      "type": "Notice",
+      "org": "NTA",
+      "group": "Engineering & Medical Entrance",
+      "state": "All India"
     },
     {
       "id": "24b00bcf0910adda",
-      "category": "SSC",
+      "category": "Central Govt Jobs",
       "title": "Grade 'C' Stenographers Limited Departmental Competitive Examination, 2025 : Uploading of Final Answer Key and Final Marks",
       "posted_date": "2026-09-17",
       "source": "ssc.gov.in",
-      "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/writeup_finalanswerkey_17092026.pdf"
+      "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/writeup_finalanswerkey_17092026.pdf",
+      "type": "Answer Key",
+      "org": "SSC",
+      "group": "Central Govt Jobs",
+      "state": "All India",
+      "exam": "SSC Departmental Exams"
     },
     {
       "id": "215fb8fae078220d",
-      "category": "SSC",
+      "category": "Central Govt Jobs",
       "title": "Important Notice - Junior Engineer Examination, 2026",
       "posted_date": "2026-09-17",
       "source": "ssc.gov.in",
-      "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/English_JE_17092026.pdf"
+      "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/English_JE_17092026.pdf",
+      "type": "Notice",
+      "org": "SSC",
+      "group": "Central Govt Jobs",
+      "state": "All India",
+      "exam": "SSC JE"
     },
     {
       "id": "eff23a299823a479",
-      "category": "SSC",
+      "category": "Central Govt Jobs",
       "title": "Recruitment of Scientific Assistant in IMD through Junior Engineer Examination, 2026",
       "posted_date": "2026-09-16",
       "source": "ssc.gov.in",
-      "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/notice_16092026.pdf"
+      "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/notice_16092026.pdf",
+      "type": "Jobs",
+      "org": "SSC",
+      "group": "Central Govt Jobs",
+      "state": "All India",
+      "exam": "SSC JE"
     },
     {
       "id": "e46740651dff197a",
-      "category": "Entrance Exams",
+      "category": "Engineering & Medical Entrance",
       "title": "Publication of the Examination Calendar of the National Testing Agency (NTA) up to March 2027 - reg.",
       "posted_date": "2026-09-16",
       "source": "nta.ac.in",
-      "link": "https://nta.ac.in/Download/Notice/Notice_20260916195948.pdf"
+      "link": "https://nta.ac.in/Download/Notice/Notice_20260916195948.pdf",
+      "type": "Exam Date",
+      "org": "NTA",
+      "group": "Engineering & Medical Entrance",
+      "state": "All India"
     },
     {
       "id": "cbbdbffd5baa1088",
-      "category": "Entrance Exams",
+      "category": "Engineering & Medical Entrance",
       "title": "EoI for Translation Reviewers and Corrigendum",
       "posted_date": "2026-09-15",
       "source": "nta.ac.in",
-      "link": "https://nta.ac.in/Download/Notice/Notice_20260915213027.pdf"
+      "link": "https://nta.ac.in/Download/Notice/Notice_20260915213027.pdf",
+      "type": "Notice",
+      "org": "NTA",
+      "group": "Engineering & Medical Entrance",
+      "state": "All India"
     },
     {
       "id": "54024332ce5a54be",
-      "category": "Entrance Exams",
+      "category": "Engineering & Medical Entrance",
       "title": "EoI for Subject Matter Expert and Corrigendum",
       "posted_date": "2026-09-15",
       "source": "nta.ac.in",
-      "link": "https://nta.ac.in/Download/Notice/Notice_20260915212856.pdf"
+      "link": "https://nta.ac.in/Download/Notice/Notice_20260915212856.pdf",
+      "type": "Notice",
+      "org": "NTA",
+      "group": "Engineering & Medical Entrance",
+      "state": "All India"
     },
     {
       "id": "0a0a9cd8f35e1826",
-      "category": "Entrance Exams",
+      "category": "Engineering & Medical Entrance",
       "title": "Relocation of NTA Office",
       "posted_date": "2026-09-15",
       "source": "nta.ac.in",
-      "link": "https://nta.ac.in/Download/Notice/Notice_20260915113220.pdf"
+      "link": "https://nta.ac.in/Download/Notice/Notice_20260915113220.pdf",
+      "type": "Notice",
+      "org": "NTA",
+      "group": "Engineering & Medical Entrance",
+      "state": "All India"
     },
     {
       "id": "ae7f596566e2565b",
-      "category": "SSC",
+      "category": "Central Govt Jobs",
       "title": "Phase-VIII/2020/Selection Posts and Phase-X/2022/Selection Posts and Ladakh/2022 Examinations – Declaration of Marks of Computer Based Examination",
       "posted_date": "2026-09-14",
       "source": "ssc.gov.in",
-      "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/writeup_selectionpost_14092026.pdf"
+      "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/writeup_selectionpost_14092026.pdf",
+      "type": "Result",
+      "org": "SSC",
+      "group": "Central Govt Jobs",
+      "state": "All India",
+      "exam": "SSC Selection Posts"
     },
     {
       "id": "1a5bd8340b02bd9b",
-      "category": "SSC",
+      "category": "Central Govt Jobs",
       "title": "Important Notice - Schedule of Examination.",
       "posted_date": "2026-09-12",
       "source": "ssc.gov.in",
-      "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Important Notice 2026_cgle_2026_12092026.pdf"
+      "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Important Notice 2026_cgle_2026_12092026.pdf",
+      "type": "Exam Date",
+      "org": "SSC",
+      "group": "Central Govt Jobs",
+      "state": "All India"
     },
     {
       "id": "d966636d0302900d",
-      "category": "SSC",
+      "category": "Central Govt Jobs",
       "title": "Calling Options/Preferences by CBIC from selected candidates for the post of Stenographer Grade I/Grade C for allocation of Zones/Formations - Stenographer Grade C and D Examination, 2025- reg.",
       "posted_date": "2026-09-11",
       "source": "ssc.gov.in",
-      "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Stenographer_GradeC_10092026.pdf"
+      "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Stenographer_GradeC_10092026.pdf",
+      "type": "Result",
+      "org": "SSC",
+      "group": "Central Govt Jobs",
+      "state": "All India",
+      "exam": "SSC Stenographer"
     },
     {
       "id": "956e227b2c4cc324",
-      "category": "SSC",
+      "category": "Central Govt Jobs",
       "title": "IMPORTANT NOTICE - Instructions for PwBD Candidates with Locomotor Disability for Selection Post",
       "posted_date": "2026-09-11",
       "source": "ssc.gov.in",
-      "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/notice_11092026.pdf"
+      "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/notice_11092026.pdf",
+      "type": "Notice",
+      "org": "SSC",
+      "group": "Central Govt Jobs",
+      "state": "All India",
+      "exam": "SSC Selection Posts"
     },
     {
       "id": "5594361e45583239",
-      "category": "Entrance Exams",
+      "category": "Teaching & Research",
       "title": "Declaration of Result and Rank of the Joint CSIR-UGC NET June 2026 Examination",
       "posted_date": "2026-09-11",
       "source": "nta.ac.in",
-      "link": "https://nta.ac.in/Download/Notice/Notice_20260911000627.pdf"
+      "link": "https://nta.ac.in/Download/Notice/Notice_20260911000627.pdf",
+      "type": "Result",
+      "org": "NTA",
+      "group": "Teaching & Research",
+      "state": "All India",
+      "exam": "CSIR-UGC NET"
     },
     {
       "id": "351b90fed556b02f",
-      "category": "SSC",
+      "category": "Central Govt Jobs",
       "title": "Calling Options/Preferences by CBIC from selected candidates for the post of Stenographer Grade II/Grade D for allocation of Zones/Formations - Stenographer Grade C and D Examination, 2025-reg",
       "posted_date": "2026-09-11",
       "source": "ssc.gov.in",
-      "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Stenographer_GradeD_10092026.pdf"
+      "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Stenographer_GradeD_10092026.pdf",
+      "type": "Result",
+      "org": "SSC",
+      "group": "Central Govt Jobs",
+      "state": "All India",
+      "exam": "SSC Stenographer"
     },
     {
       "id": "d580b39fb407bc57",
-      "category": "Entrance Exams",
+      "category": "Teaching & Research",
       "title": "Challenge of Provisional Answer Keys for UGC-NET June 2026 Re-Exam-reg.",
       "posted_date": "2026-09-10",
       "source": "nta.ac.in",
-      "link": "https://nta.ac.in/Download/Notice/Notice_20260910210851.pdf"
+      "link": "https://nta.ac.in/Download/Notice/Notice_20260910210851.pdf",
+      "type": "Answer Key",
+      "org": "NTA",
+      "group": "Teaching & Research",
+      "state": "All India",
+      "exam": "UGC-NET"
     },
     {
       "id": "c400874d4f50045f",
-      "category": "SSC",
+      "category": "Central Govt Jobs",
       "title": "Notice of Sub-Inspector in Delhi Police and Central Armed Police Forces Examination, 2026.",
       "posted_date": "2026-09-10",
       "source": "ssc.gov.in",
-      "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_capf_2026.pdf"
+      "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_capf_2026.pdf",
+      "type": "Jobs",
+      "org": "SSC",
+      "group": "Central Govt Jobs",
+      "state": "All India",
+      "exam": "SSC CPO (SI)"
     },
     {
       "id": "2537ce25e6b56415",
-      "category": "SSC",
+      "category": "Central Govt Jobs",
       "title": "Addendum- Notice of Junior Engineer Examination, 2026",
       "posted_date": "2026-09-10",
       "source": "ssc.gov.in",
-      "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Addendum_JE_10092026.pdf"
+      "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Addendum_JE_10092026.pdf",
+      "type": "Notice",
+      "org": "SSC",
+      "group": "Central Govt Jobs",
+      "state": "All India",
+      "exam": "SSC JE"
     },
     {
       "id": "f5d6b537ffd6a9bb",
-      "category": "SSC",
+      "category": "Central Govt Jobs",
       "title": "Declaration of Result of Annual Departmental Stenography Test, 2024",
       "posted_date": "2026-09-09",
       "source": "ssc.gov.in",
-      "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Result_writeup_stenography_09092026.pdf"
+      "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Result_writeup_stenography_09092026.pdf",
+      "type": "Result",
+      "org": "SSC",
+      "group": "Central Govt Jobs",
+      "state": "All India",
+      "exam": "SSC Departmental Exams"
     },
     {
       "id": "f07c5ba0a41d11d8",
-      "category": "SSC",
+      "category": "Central Govt Jobs",
       "title": "Senior Secretariat Assistant / Upper Division Clerk Grade Limited Departmental Competitive Examination, 2025 [Central Secretariat Clerical Service (CSCS) Cadre of Department of Personnel and Training (DoPT)]: Uploading of Tentative Answer Keys along with Candidates’ Response Sheet(s).",
       "posted_date": "2026-09-09",
       "source": "ssc.gov.in",
-      "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/writeup_tentative_answer_key_09092026.pdf"
+      "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/writeup_tentative_answer_key_09092026.pdf",
+      "type": "Answer Key",
+      "org": "SSC",
+      "group": "Central Govt Jobs",
+      "state": "All India",
+      "exam": "SSC Departmental Exams"
     },
     {
       "id": "a6ccce4d1701c67a",
-      "category": "SSC",
+      "category": "Central Govt Jobs",
       "title": "Senior Secretariat Assistant/ Upper Division Clerk Grade Limited Departmental Competitive Examination, 2025: Uploading of Tentative Answer Keys along with Candidates’ Response Sheet(s).",
       "posted_date": "2026-09-09",
       "source": "ssc.gov.in",
-      "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Writeup_09092026.pdf"
+      "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Writeup_09092026.pdf",
+      "type": "Answer Key",
+      "org": "SSC",
+      "group": "Central Govt Jobs",
+      "state": "All India",
+      "exam": "SSC Departmental Exams"
     },
     {
       "id": "7ecd91c3e2893fa6",
-      "category": "SSC",
+      "category": "Central Govt Jobs",
       "title": "Declaration of Result of Annual Departmental Typing Test, 2024",
       "posted_date": "2026-09-09",
       "source": "ssc.gov.in",
-      "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Result_writeup_typing_09092026.pdf"
+      "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Result_writeup_typing_09092026.pdf",
+      "type": "Result",
+      "org": "SSC",
+      "group": "Central Govt Jobs",
+      "state": "All India",
+      "exam": "SSC Departmental Exams"
     },
     {
       "id": "66f88e3cc9b4ca64",
-      "category": "Entrance Exams",
+      "category": "Central Govt Jobs",
       "title": "Extension of last date for inviting application for various posts in National Testing agency (NTA) on deputation basis-Reg",
       "posted_date": "2026-09-09",
       "source": "nta.ac.in",
-      "link": "https://nta.ac.in/Download/Notice/Notice_20260909172041.pdf"
+      "link": "https://nta.ac.in/Download/Notice/Notice_20260909172041.pdf",
+      "type": "Jobs",
+      "org": "NTA",
+      "group": "Central Govt Jobs",
+      "state": "All India",
+      "exam": "NTA Recruitment",
+      "badge": "Date extended"
     },
     {
       "id": "530e258147b41bc3",
-      "category": "SSC",
+      "category": "Central Govt Jobs",
       "title": "Junior Secretariat Assistant/ Lower Division Clerk Grade Limited Departmental Competitive Examination, 2025: Uploading of Tentative Answer Keys along with Candidates’ Response Sheet(s)",
       "posted_date": "2026-09-09",
       "source": "ssc.gov.in",
-      "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Write_up_09092026.pdf"
+      "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Write_up_09092026.pdf",
+      "type": "Answer Key",
+      "org": "SSC",
+      "group": "Central Govt Jobs",
+      "state": "All India",
+      "exam": "SSC Departmental Exams"
     },
     {
       "id": "0fefdfdfc19465b6",
-      "category": "SSC",
+      "category": "Central Govt Jobs",
       "title": "Assistant Section Officer/ Assistant Grade Limited Departmental Competitive Examination, 2025: Uploading of Tentative Answer Keys along with Candidates’ Response Sheet(s).",
       "posted_date": "2026-09-09",
       "source": "ssc.gov.in",
-      "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Write_up_answerkey_09092026.pdf"
+      "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Write_up_answerkey_09092026.pdf",
+      "type": "Answer Key",
+      "org": "SSC",
+      "group": "Central Govt Jobs",
+      "state": "All India",
+      "exam": "SSC Departmental Exams"
     },
     {
       "id": "fd3079f07b71d9e8",
-      "category": "SSC",
+      "category": "Central Govt Jobs",
       "title": "Final Vacancies of Combined Hindi Translators Examination, 2025 (as on 08.09.2026)",
       "posted_date": "2026-09-08",
       "source": "ssc.gov.in",
-      "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Final_Vacancies_08092026.pdf"
+      "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Final_Vacancies_08092026.pdf",
+      "type": "Notice",
+      "org": "SSC",
+      "group": "Central Govt Jobs",
+      "state": "All India",
+      "exam": "SSC Hindi Translator"
     },
     {
       "id": "be8b664e1873a3ad",
-      "category": "SSC",
+      "category": "Central Govt Jobs",
       "title": "Tentative vacancy of Assistant Section Officer/Assistant Grade Limited Departmental Competitive Examination, 2025",
       "posted_date": "2026-09-08",
       "source": "ssc.gov.in",
-      "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Tentative_vacancies_08092026.pdf"
+      "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Tentative_vacancies_08092026.pdf",
+      "type": "Notice",
+      "org": "SSC",
+      "group": "Central Govt Jobs",
+      "state": "All India",
+      "exam": "SSC Departmental Exams"
     },
     {
       "id": "b0b12d6e659b3084",
-      "category": "Entrance Exams",
+      "category": "Teaching & Research",
       "title": "Public Notice regarding Advisory to candidates appearing for UGC-NET Re-Examination at Centre in Delhi",
       "posted_date": "2026-09-08",
       "source": "nta.ac.in",
-      "link": "https://nta.ac.in/Download/Notice/Notice_20260908120656.pdf"
+      "link": "https://nta.ac.in/Download/Notice/Notice_20260908120656.pdf",
+      "type": "Notice",
+      "org": "NTA",
+      "group": "Teaching & Research",
+      "state": "All India",
+      "exam": "UGC-NET"
     },
     {
       "id": "a745e2f251324453",
-      "category": "SSC",
+      "category": "Central Govt Jobs",
       "title": "Combined Hindi Translators Examination, 2025: Sample Option-cum-Preference Form",
       "posted_date": "2026-09-08",
       "source": "ssc.gov.in",
-      "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Sample_Option_Form_CHTE_2025_08092026.pdf"
+      "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Sample_Option_Form_CHTE_2025_08092026.pdf",
+      "type": "Notice",
+      "org": "SSC",
+      "group": "Central Govt Jobs",
+      "state": "All India",
+      "exam": "SSC Hindi Translator"
     },
     {
       "id": "5edf1f9b6b629fe4",
-      "category": "SSC",
+      "category": "Central Govt Jobs",
       "title": "Combined Hindi Translators Examination, 2025: Important Notice regarding Option-cum-Preference Form",
       "posted_date": "2026-09-08",
       "source": "ssc.gov.in",
-      "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Important_Notice_Option_Form_CHTE_2025_08092026.pdf"
+      "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Important_Notice_Option_Form_CHTE_2025_08092026.pdf",
+      "type": "Notice",
+      "org": "SSC",
+      "group": "Central Govt Jobs",
+      "state": "All India",
+      "exam": "SSC Hindi Translator"
     },
     {
       "id": "373d45779a282412",
-      "category": "SSC",
+      "category": "Central Govt Jobs",
       "title": "Information regarding the city of examination and Admission Certificate for the candidates of Phase-XIV/2026/Selection Posts Examination (CBE)",
       "posted_date": "2026-09-08",
       "source": "ssc.gov.in",
-      "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/notice_for_selectionpost_08092026.pdf"
+      "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/notice_for_selectionpost_08092026.pdf",
+      "type": "Admit Card",
+      "org": "SSC",
+      "group": "Central Govt Jobs",
+      "state": "All India",
+      "exam": "SSC Selection Posts"
     },
     {
       "id": "ec7dacef318f07b0",
-      "category": "SSC",
+      "category": "Central Govt Jobs",
       "title": "Verification of Compensatory Time / Scribe Entitlement and Document Examination for PwBD Candidates with Locomotor Disability",
       "posted_date": "2026-09-07",
       "source": "ssc.gov.in",
-      "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Important Notice.pdf"
+      "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Important Notice.pdf",
+      "type": "Notice",
+      "org": "SSC",
+      "group": "Central Govt Jobs",
+      "state": "All India"
     },
     {
       "id": "9732fc6d41eff84c",
-      "category": "SSC",
+      "category": "Central Govt Jobs",
       "title": "Advisory to Candidates and Exam Functionaries for Computer Based Examinations of SSC",
       "posted_date": "2026-09-07",
       "source": "ssc.gov.in",
-      "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/ADVISORY.pdf"
+      "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/ADVISORY.pdf",
+      "type": "Notice",
+      "org": "SSC",
+      "group": "Central Govt Jobs",
+      "state": "All India"
     },
     {
       "id": "2b0bd4fc486b6138",
-      "category": "SSC",
+      "category": "Central Govt Jobs",
       "title": "Notice of Combined Higher Secondary (10+2) Level Examination, 2026",
       "posted_date": "2026-09-07",
       "source": "ssc.gov.in",
-      "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_chsle_2026.pdf"
+      "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_chsle_2026.pdf",
+      "type": "Jobs",
+      "org": "SSC",
+      "group": "Central Govt Jobs",
+      "state": "All India",
+      "exam": "SSC CHSL"
     }
   ]
 }

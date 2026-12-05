@@ -14,6 +14,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).parent))
 
 from sources import ibps, nta, ssc  # add new site parsers here
+from tagging import tag_all
 
 SOURCES = [nta, ssc, ibps]
 KEEP_DAYS = 90
@@ -48,10 +49,14 @@ def main() -> int:
 
     keep = [n for n in merged.values()
             if date.fromisoformat(n["posted_date"]) >= since]
+    # Labels (type, group, exam...) are worked out again every run, so
+    # improved rules and hand fixes also apply to older items.
+    keep = tag_all(keep)
     keep.sort(key=lambda n: (n["posted_date"], n["id"]), reverse=True)
 
     OUT.write_text(json.dumps({
         "is_sample": False,
+        "schema": 2,
         "generated_at": datetime.now(IST).isoformat(timespec="seconds"),
         "sources": status,
         "notifications": keep,
