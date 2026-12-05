@@ -1,6 +1,6 @@
 {
   "is_sample": false,
-  "generated_at": "2026-12-05T13:29:22+05:30",
+  "generated_at": "2026-12-05T13:31:21+05:30",
   "sources": [
     {
       "source": "nta.ac.in",
@@ -16,8 +16,9 @@
     },
     {
       "source": "ibps.in",
-      "ok": false,
-      "error": "robots.txt does not allow https://www.ibps.in/index.php/crp-updates/"
+      "ok": true,
+      "found": 6,
+      "new": 0
     }
   ],
   "notifications": [
