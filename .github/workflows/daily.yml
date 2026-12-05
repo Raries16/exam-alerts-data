@@ -1,0 +1,29 @@
+# Runs the scraper once a day and saves any new notifications.
+name: Daily update
+
+on:
+  schedule:
+    - cron: "30 1 * * *"   # 01:30 UTC = 7:00 AM India time
+  workflow_dispatch:        # lets you run it by hand from the Actions tab
+
+permissions:
+  contents: write           # needed to save notifications.json back to the repo
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - run: pip install -r scraper/requirements.txt
+      - run: python scraper/run.py
+      - name: Save changes
+        run: |
+          git config user.name "exam-alerts-bot"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add notifications.json
+          git diff --cached --quiet || git commit -m "Update notifications $(date -u +%F)"
+          git push
