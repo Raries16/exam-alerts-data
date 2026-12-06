@@ -1,5 +1,5 @@
 # Runs the scraper every 30 minutes and saves any new notifications.
-# (GitHub may start a run 5-20 minutes late when it is busy.)
+# (GitHub may start a run 5-20 minutes late, or skip one, when it is busy.)
 name: Update notifications
 
 on:
