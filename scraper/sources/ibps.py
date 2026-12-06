@@ -19,7 +19,7 @@ PAGE = "https://www.ibps.in/index.php/crp-updates/"
 DATED = re.compile(r"^(\d{1,2} [A-Za-z]{3} \d{2})\s+(.+)$")
 
 
-def fetch(since: date) -> list[dict]:
+def fetch(since: date, known: frozenset = frozenset()) -> list[dict]:
     soup = BeautifulSoup(get(PAGE).text, "html.parser")
     items, seen_any = [], False
     for a in soup.find_all("a", href=True):

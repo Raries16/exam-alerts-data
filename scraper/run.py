@@ -1,4 +1,4 @@
-"""Daily job: read every source, add new items to notifications.json.
+"""Scheduled job (every 30 minutes): read every source, add new items to notifications.json.
 
 Run from the repo root:  python scraper/run.py
 - One parser per site (scraper/sources/*.py). A failing site is logged and
@@ -35,7 +35,7 @@ def main() -> int:
     new_items, status = [], []
     for src in SOURCES:
         try:
-            found = src.fetch(since)
+            found = src.fetch(since, frozenset(merged))
             added = [n for n in found if n["id"] not in merged]
             for n in added:
                 merged[n["id"]] = n
@@ -54,16 +54,22 @@ def main() -> int:
     keep = tag_all(keep)
     keep.sort(key=lambda n: (n["posted_date"], n["id"]), reverse=True)
 
-    OUT.write_text(json.dumps({
-        "is_sample": False,
-        "schema": 2,
-        "generated_at": datetime.now(IST).isoformat(timespec="seconds"),
-        "sources": status,
-        "notifications": keep,
-    }, indent=2, ensure_ascii=False) + "\n")
+    # Only save when the notifications really changed, so a run that finds
+    # nothing new doesn't create a new version of the file every 30 minutes.
+    old_list = json.loads(OUT.read_text()).get("notifications") if OUT.exists() else None
+    if keep == old_list:
+        print("No changes; file left as it is.")
+    else:
+        OUT.write_text(json.dumps({
+            "is_sample": False,
+            "schema": 2,
+            "generated_at": datetime.now(IST).isoformat(timespec="seconds"),
+            "sources": status,
+            "notifications": keep,
+        }, indent=2, ensure_ascii=False) + "\n")
+        print(f"Saved {len(keep)} items ({len(new_items)} new) to {OUT.name}")
 
     # Phase 3 will send push alerts for new_items here.
-    print(f"Saved {len(keep)} items ({len(new_items)} new) to {OUT.name}")
     # Fail the run only if every source failed, so GitHub shows a red mark.
     return 0 if any(s["ok"] for s in status) else 1
 

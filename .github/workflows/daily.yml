@@ -1,10 +1,15 @@
-# Runs the scraper once a day and saves any new notifications.
-name: Daily update
+# Runs the scraper every 30 minutes and saves any new notifications.
+# (GitHub may start a run 5-20 minutes late when it is busy.)
+name: Update notifications
 
 on:
   schedule:
-    - cron: "30 1 * * *"   # 01:30 UTC = 7:00 AM India time
+    - cron: "7,37 * * * *"  # twice an hour (off the busy :00/:30 marks)
   workflow_dispatch:        # lets you run it by hand from the Actions tab
+
+concurrency:               # never run two updates at the same time
+  group: update
+  cancel-in-progress: false
 
 permissions:
   contents: write           # needed to save notifications.json back to the repo
@@ -25,5 +30,5 @@ jobs:
           git config user.name "exam-alerts-bot"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add notifications.json
-          git diff --cached --quiet || git commit -m "Update notifications $(date -u +%F)"
+          git diff --cached --quiet || git commit -m "Update notifications $(date -u +'%F %H:%M') UTC"
           git push

@@ -28,7 +28,9 @@ def _query(page: int) -> str:
     return API + "?" + "&".join(f"{k}={v}" for k, v in params.items())
 
 
-def fetch(since: date) -> list[dict]:
+def fetch(since: date, known: frozenset = frozenset()) -> list[dict]:
+    """known = ids we already have; once a whole page is known we stop,
+    so a normal 30-minute run needs only one request."""
     items = []
     for page in range(1, MAX_PAGES + 1):
         data = get(_query(page)).json()
@@ -54,6 +56,8 @@ def fetch(since: date) -> list[dict]:
             })
         if not rows:
             break
+        if all(make_id(SOURCE, _link(r) or "") in known for r in rows):
+            break  # nothing new on this page, so nothing new after it
     return items
 
 

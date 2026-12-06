@@ -24,7 +24,7 @@ SKIP_WORDS = ("empanelment", "tender", "invigilator", "city coordinator")
 DATE_IN_NAME = re.compile(r"Notice_(\d{4})(\d{2})(\d{2})\d*", re.IGNORECASE)
 
 
-def fetch(since: date) -> list[dict]:
+def fetch(since: date, known: frozenset = frozenset()) -> list[dict]:
     html = get(PAGE).text
     soup = BeautifulSoup(html, "html.parser")
     box = soup.select_one("div.box-part-home-latest")
