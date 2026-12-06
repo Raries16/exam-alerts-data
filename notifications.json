@@ -1,25 +1,24 @@
 {
   "is_sample": false,
   "schema": 2,
-  "generated_at": "2026-12-05T16:23:48+05:30",
+  "generated_at": "2026-12-07T04:25:43+05:30",
   "sources": [
     {
       "source": "nta.ac.in",
       "ok": true,
       "found": 68,
-      "new": 1
+      "new": 0
     },
     {
       "source": "ssc.gov.in",
       "ok": true,
-      "found": 68,
+      "found": 10,
       "new": 0
     },
     {
       "source": "ibps.in",
-      "ok": true,
-      "found": 6,
-      "new": 0
+      "ok": false,
+      "error": "not allowed: could not reach robots.txt (SSLError) for https://www.ibps.in/index.php/crp-updates/"
     }
   ],
   "notifications": [
@@ -1826,43 +1825,6 @@
       "group": "Central Govt Jobs",
       "state": "All India",
       "exam": "SSC Selection Posts"
-    },
-    {
-      "id": "ec7dacef318f07b0",
-      "category": "Central Govt Jobs",
-      "title": "Verification of Compensatory Time / Scribe Entitlement and Document Examination for PwBD Candidates with Locomotor Disability",
-      "posted_date": "2026-09-07",
-      "source": "ssc.gov.in",
-      "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Important Notice.pdf",
-      "type": "Notice",
-      "org": "SSC",
-      "group": "Central Govt Jobs",
-      "state": "All India"
-    },
-    {
-      "id": "9732fc6d41eff84c",
-      "category": "Central Govt Jobs",
-      "title": "Advisory to Candidates and Exam Functionaries for Computer Based Examinations of SSC",
-      "posted_date": "2026-09-07",
-      "source": "ssc.gov.in",
-      "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/ADVISORY.pdf",
-      "type": "Notice",
-      "org": "SSC",
-      "group": "Central Govt Jobs",
-      "state": "All India"
-    },
-    {
-      "id": "2b0bd4fc486b6138",
-      "category": "Central Govt Jobs",
-      "title": "Notice of Combined Higher Secondary (10+2) Level Examination, 2026",
-      "posted_date": "2026-09-07",
-      "source": "ssc.gov.in",
-      "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_chsle_2026.pdf",
-      "type": "Jobs",
-      "org": "SSC",
-      "group": "Central Govt Jobs",
-      "state": "All India",
-      "exam": "SSC CHSL"
     }
   ]
 }
