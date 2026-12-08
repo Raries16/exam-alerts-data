@@ -1,13 +1,13 @@
 {
   "is_sample": false,
   "schema": 2,
-  "generated_at": "2026-12-08T10:54:48+05:30",
+  "generated_at": "2026-12-08T22:38:03+05:30",
   "sources": [
     {
       "source": "nta.ac.in",
       "ok": true,
-      "found": 67,
-      "new": 0
+      "found": 70,
+      "new": 3
     },
     {
       "source": "ssc.gov.in",
@@ -22,6 +22,45 @@
     }
   ],
   "notifications": [
+    {
+      "id": "c9969b250b7b1b49",
+      "category": "Defence",
+      "title": "Release of Admit Cards for Rashtriya Military Schools Common Entrance Test(RMSs CET)-2026-Reg",
+      "posted_date": "2026-12-08",
+      "source": "nta.ac.in",
+      "link": "https://nta.ac.in/Download/Notice/Notice_20261208150038.pdf",
+      "type": "Admit Card",
+      "org": "NTA",
+      "group": "Defence",
+      "state": "All India",
+      "exam": "Military School (RMS CET)"
+    },
+    {
+      "id": "9d5fc37b73e2c403",
+      "category": "Defence",
+      "title": "Correction in Particulars of the Online Application Form of Common Entrance Examination for Army Cadet College-January 2027-reg.",
+      "posted_date": "2026-12-08",
+      "source": "nta.ac.in",
+      "link": "https://nta.ac.in/Download/Notice/Notice_20261208203717.pdf",
+      "type": "Notice",
+      "org": "NTA",
+      "group": "Defence",
+      "state": "All India",
+      "exam": "Army Cadet College"
+    },
+    {
+      "id": "1f9a68a76d6df2d1",
+      "category": "Teaching & Research",
+      "title": "Release of Admit Card for UGC-NET December 2026-reg.",
+      "posted_date": "2026-12-08",
+      "source": "nta.ac.in",
+      "link": "https://nta.ac.in/Download/Notice/Notice_20261208114953.pdf",
+      "type": "Admit Card",
+      "org": "NTA",
+      "group": "Teaching & Research",
+      "state": "All India",
+      "exam": "UGC-NET"
+    },
     {
       "id": "f7b240c7598e81f0",
       "category": "Teaching & Research",
