@@ -1,13 +1,13 @@
 {
   "is_sample": false,
   "schema": 2,
-  "generated_at": "2026-12-08T22:38:03+05:30",
+  "generated_at": "2026-12-09T08:24:39+05:30",
   "sources": [
     {
       "source": "nta.ac.in",
       "ok": true,
-      "found": 70,
-      "new": 3
+      "found": 69,
+      "new": 0
     },
     {
       "source": "ssc.gov.in",
@@ -17,8 +17,9 @@
     },
     {
       "source": "ibps.in",
-      "ok": false,
-      "error": "not allowed: could not reach robots.txt (SSLError) for https://www.ibps.in/index.php/crp-updates/"
+      "ok": true,
+      "found": 6,
+      "new": 1
     }
   ],
   "notifications": [
@@ -60,6 +61,19 @@
       "group": "Teaching & Research",
       "state": "All India",
       "exam": "UGC-NET"
+    },
+    {
+      "id": "0985217f51641be4",
+      "category": "Banking",
+      "title": "Result Status of Online Main Examination for CRP-SPL-XVI",
+      "posted_date": "2026-12-08",
+      "source": "ibps.in",
+      "link": "https://ibpsreg.ibps.in/crpspxvimy26/rstfa_dece26/login.php?appid=1bd91b91e0149ce2829532bed6e2e499",
+      "type": "Result",
+      "org": "IBPS",
+      "group": "Banking",
+      "state": "All India",
+      "exam": "IBPS SO"
     },
     {
       "id": "f7b240c7598e81f0",
@@ -1694,98 +1708,6 @@
       "group": "Central Govt Jobs",
       "state": "All India",
       "exam": "SSC JE"
-    },
-    {
-      "id": "f5d6b537ffd6a9bb",
-      "category": "Central Govt Jobs",
-      "title": "Declaration of Result of Annual Departmental Stenography Test, 2024",
-      "posted_date": "2026-09-09",
-      "source": "ssc.gov.in",
-      "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Result_writeup_stenography_09092026.pdf",
-      "type": "Result",
-      "org": "SSC",
-      "group": "Central Govt Jobs",
-      "state": "All India",
-      "exam": "SSC Departmental Exams"
-    },
-    {
-      "id": "f07c5ba0a41d11d8",
-      "category": "Central Govt Jobs",
-      "title": "Senior Secretariat Assistant / Upper Division Clerk Grade Limited Departmental Competitive Examination, 2025 [Central Secretariat Clerical Service (CSCS) Cadre of Department of Personnel and Training (DoPT)]: Uploading of Tentative Answer Keys along with Candidates’ Response Sheet(s).",
-      "posted_date": "2026-09-09",
-      "source": "ssc.gov.in",
-      "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/writeup_tentative_answer_key_09092026.pdf",
-      "type": "Answer Key",
-      "org": "SSC",
-      "group": "Central Govt Jobs",
-      "state": "All India",
-      "exam": "SSC Departmental Exams"
-    },
-    {
-      "id": "a6ccce4d1701c67a",
-      "category": "Central Govt Jobs",
-      "title": "Senior Secretariat Assistant/ Upper Division Clerk Grade Limited Departmental Competitive Examination, 2025: Uploading of Tentative Answer Keys along with Candidates’ Response Sheet(s).",
-      "posted_date": "2026-09-09",
-      "source": "ssc.gov.in",
-      "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Writeup_09092026.pdf",
-      "type": "Answer Key",
-      "org": "SSC",
-      "group": "Central Govt Jobs",
-      "state": "All India",
-      "exam": "SSC Departmental Exams"
-    },
-    {
-      "id": "7ecd91c3e2893fa6",
-      "category": "Central Govt Jobs",
-      "title": "Declaration of Result of Annual Departmental Typing Test, 2024",
-      "posted_date": "2026-09-09",
-      "source": "ssc.gov.in",
-      "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Result_writeup_typing_09092026.pdf",
-      "type": "Result",
-      "org": "SSC",
-      "group": "Central Govt Jobs",
-      "state": "All India",
-      "exam": "SSC Departmental Exams"
-    },
-    {
-      "id": "66f88e3cc9b4ca64",
-      "category": "Central Govt Jobs",
-      "title": "Extension of last date for inviting application for various posts in National Testing agency (NTA) on deputation basis-Reg",
-      "posted_date": "2026-09-09",
-      "source": "nta.ac.in",
-      "link": "https://nta.ac.in/Download/Notice/Notice_20260909172041.pdf",
-      "type": "Jobs",
-      "org": "NTA",
-      "group": "Central Govt Jobs",
-      "state": "All India",
-      "exam": "NTA Recruitment",
-      "badge": "Date extended"
-    },
-    {
-      "id": "530e258147b41bc3",
-      "category": "Central Govt Jobs",
-      "title": "Junior Secretariat Assistant/ Lower Division Clerk Grade Limited Departmental Competitive Examination, 2025: Uploading of Tentative Answer Keys along with Candidates’ Response Sheet(s)",
-      "posted_date": "2026-09-09",
-      "source": "ssc.gov.in",
-      "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Write_up_09092026.pdf",
-      "type": "Answer Key",
-      "org": "SSC",
-      "group": "Central Govt Jobs",
-      "state": "All India",
-      "exam": "SSC Departmental Exams"
-    },
-    {
-      "id": "0fefdfdfc19465b6",
-      "category": "Central Govt Jobs",
-      "title": "Assistant Section Officer/ Assistant Grade Limited Departmental Competitive Examination, 2025: Uploading of Tentative Answer Keys along with Candidates’ Response Sheet(s).",
-      "posted_date": "2026-09-09",
-      "source": "ssc.gov.in",
-      "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Write_up_answerkey_09092026.pdf",
-      "type": "Answer Key",
-      "org": "SSC",
-      "group": "Central Govt Jobs",
-      "state": "All India",
-      "exam": "SSC Departmental Exams"
     }
   ]
 }
