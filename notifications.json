@@ -1,28 +1,52 @@
 {
   "is_sample": false,
   "schema": 2,
-  "generated_at": "2026-12-09T08:24:39+05:30",
+  "generated_at": "2026-12-09T21:56:31+05:30",
   "sources": [
     {
       "source": "nta.ac.in",
       "ok": true,
-      "found": 69,
-      "new": 0
+      "found": 70,
+      "new": 1
     },
     {
       "source": "ssc.gov.in",
       "ok": true,
-      "found": 10,
-      "new": 0
+      "found": 20,
+      "new": 1
     },
     {
       "source": "ibps.in",
-      "ok": true,
-      "found": 6,
-      "new": 1
+      "ok": false,
+      "error": "not allowed: could not reach robots.txt (SSLError) for https://www.ibps.in/index.php/crp-updates/"
     }
   ],
   "notifications": [
+    {
+      "id": "e4ae08a2a9774b61",
+      "category": "Central Govt Jobs",
+      "title": "Junior Engineer Examination, 2026: Uploading of Tentative Answer Keys along with Candidates’ Response Sheet(s) of Paper-I (Telecommunication)",
+      "posted_date": "2026-12-09",
+      "source": "ssc.gov.in",
+      "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/JE_Telecommunication_tentative_answer key_09122026.pdf",
+      "type": "Answer Key",
+      "org": "SSC",
+      "group": "Central Govt Jobs",
+      "state": "All India",
+      "exam": "SSC JE"
+    },
+    {
+      "id": "50da4cde27ece7fe",
+      "category": "Engineering & Medical Entrance",
+      "title": "Re-opening of Correction Window for Category Correction for Eligible Candidates of Himachal Pradesh-reg.",
+      "posted_date": "2026-12-09",
+      "source": "nta.ac.in",
+      "link": "https://nta.ac.in/Download/Notice/Notice_20261209113544.pdf",
+      "type": "Notice",
+      "org": "NTA",
+      "group": "Engineering & Medical Entrance",
+      "state": "All India"
+    },
     {
       "id": "c9969b250b7b1b49",
       "category": "Defence",
