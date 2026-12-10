@@ -1,19 +1,19 @@
 {
   "is_sample": false,
   "schema": 2,
-  "generated_at": "2026-12-09T21:56:31+05:30",
+  "generated_at": "2026-12-10T11:56:25+05:30",
   "sources": [
     {
       "source": "nta.ac.in",
       "ok": true,
-      "found": 70,
-      "new": 1
+      "found": 69,
+      "new": 0
     },
     {
       "source": "ssc.gov.in",
       "ok": true,
-      "found": 20,
-      "new": 1
+      "found": 10,
+      "new": 0
     },
     {
       "source": "ibps.in",
@@ -1693,45 +1693,6 @@
       "group": "Central Govt Jobs",
       "state": "All India",
       "exam": "SSC Stenographer"
-    },
-    {
-      "id": "d580b39fb407bc57",
-      "category": "Teaching & Research",
-      "title": "Challenge of Provisional Answer Keys for UGC-NET June 2026 Re-Exam-reg.",
-      "posted_date": "2026-09-10",
-      "source": "nta.ac.in",
-      "link": "https://nta.ac.in/Download/Notice/Notice_20260910210851.pdf",
-      "type": "Answer Key",
-      "org": "NTA",
-      "group": "Teaching & Research",
-      "state": "All India",
-      "exam": "UGC-NET"
-    },
-    {
-      "id": "c400874d4f50045f",
-      "category": "Central Govt Jobs",
-      "title": "Notice of Sub-Inspector in Delhi Police and Central Armed Police Forces Examination, 2026.",
-      "posted_date": "2026-09-10",
-      "source": "ssc.gov.in",
-      "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_capf_2026.pdf",
-      "type": "Jobs",
-      "org": "SSC",
-      "group": "Central Govt Jobs",
-      "state": "All India",
-      "exam": "SSC CPO (SI)"
-    },
-    {
-      "id": "2537ce25e6b56415",
-      "category": "Central Govt Jobs",
-      "title": "Addendum- Notice of Junior Engineer Examination, 2026",
-      "posted_date": "2026-09-10",
-      "source": "ssc.gov.in",
-      "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Addendum_JE_10092026.pdf",
-      "type": "Notice",
-      "org": "SSC",
-      "group": "Central Govt Jobs",
-      "state": "All India",
-      "exam": "SSC JE"
     }
   ]
 }
