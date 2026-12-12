@@ -1,12 +1,12 @@
 {
   "is_sample": false,
   "schema": 2,
-  "generated_at": "2026-12-11T04:59:07+05:30",
+  "generated_at": "2026-12-12T11:37:15+05:30",
   "sources": [
     {
       "source": "nta.ac.in",
       "ok": true,
-      "found": 69,
+      "found": 70,
       "new": 1
     },
     {
@@ -18,11 +18,37 @@
     {
       "source": "ibps.in",
       "ok": true,
-      "found": 5,
-      "new": 0
+      "found": 6,
+      "new": 1
     }
   ],
   "notifications": [
+    {
+      "id": "c13daf1973781d35",
+      "category": "Banking",
+      "title": "Result Status of Online Preliminary Examination for CRP-RRBs-XV-Officer Scale-I",
+      "posted_date": "2026-12-11",
+      "source": "ibps.in",
+      "link": "https://ibpsreg.ibps.in/rrbxvaug26/resopcla_dec26/login.php?appid=6755cebf3df3eeb9aeb3ee39c0173a02",
+      "type": "Result",
+      "org": "IBPS",
+      "group": "Banking",
+      "state": "All India",
+      "exam": "IBPS RRB"
+    },
+    {
+      "id": "21eed7ff03e3d707",
+      "category": "Teaching & Research",
+      "title": "Release of Admit Card for Joint CSIR-UGC NET December 2026 Examination",
+      "posted_date": "2026-12-11",
+      "source": "nta.ac.in",
+      "link": "https://nta.ac.in/Download/Notice/Notice_20261211184016.pdf",
+      "type": "Admit Card",
+      "org": "NTA",
+      "group": "Teaching & Research",
+      "state": "All India",
+      "exam": "CSIR-UGC NET"
+    },
     {
       "id": "167c2f8c595b4403",
       "category": "Defence",
@@ -1643,18 +1669,6 @@
       "group": "Central Govt Jobs",
       "state": "All India",
       "exam": "SSC Selection Posts"
-    },
-    {
-      "id": "1a5bd8340b02bd9b",
-      "category": "Central Govt Jobs",
-      "title": "Important Notice - Schedule of Examination.",
-      "posted_date": "2026-09-12",
-      "source": "ssc.gov.in",
-      "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Important Notice 2026_cgle_2026_12092026.pdf",
-      "type": "Exam Date",
-      "org": "SSC",
-      "group": "Central Govt Jobs",
-      "state": "All India"
     }
   ]
 }
