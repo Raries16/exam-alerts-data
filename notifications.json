@@ -1,13 +1,13 @@
 {
   "is_sample": false,
   "schema": 2,
-  "generated_at": "2026-12-12T11:37:15+05:30",
+  "generated_at": "2026-12-14T07:18:48+05:30",
   "sources": [
     {
       "source": "nta.ac.in",
       "ok": true,
       "found": 70,
-      "new": 1
+      "new": 0
     },
     {
       "source": "ssc.gov.in",
@@ -17,9 +17,8 @@
     },
     {
       "source": "ibps.in",
-      "ok": true,
-      "found": 6,
-      "new": 1
+      "ok": false,
+      "error": "not allowed: could not reach robots.txt (ConnectionError) for https://www.ibps.in/index.php/crp-updates/"
     }
   ],
   "notifications": [
@@ -1656,19 +1655,6 @@
       "org": "NTA",
       "group": "Engineering & Medical Entrance",
       "state": "All India"
-    },
-    {
-      "id": "ae7f596566e2565b",
-      "category": "Central Govt Jobs",
-      "title": "Phase-VIII/2020/Selection Posts and Phase-X/2022/Selection Posts and Ladakh/2022 Examinations – Declaration of Marks of Computer Based Examination",
-      "posted_date": "2026-09-14",
-      "source": "ssc.gov.in",
-      "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/writeup_selectionpost_14092026.pdf",
-      "type": "Result",
-      "org": "SSC",
-      "group": "Central Govt Jobs",
-      "state": "All India",
-      "exam": "SSC Selection Posts"
     }
   ]
 }
