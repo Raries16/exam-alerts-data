@@ -1,27 +1,79 @@
 {
   "is_sample": false,
   "schema": 2,
-  "generated_at": "2026-12-14T07:18:48+05:30",
+  "generated_at": "2026-12-14T22:49:22+05:30",
   "sources": [
     {
       "source": "nta.ac.in",
       "ok": true,
-      "found": 70,
-      "new": 0
+      "found": 73,
+      "new": 3
     },
     {
       "source": "ssc.gov.in",
       "ok": true,
-      "found": 10,
-      "new": 0
+      "found": 20,
+      "new": 1
     },
     {
       "source": "ibps.in",
       "ok": false,
-      "error": "not allowed: could not reach robots.txt (ConnectionError) for https://www.ibps.in/index.php/crp-updates/"
+      "error": "not allowed: could not reach robots.txt (ConnectTimeout) for https://www.ibps.in/index.php/crp-updates/"
     }
   ],
   "notifications": [
+    {
+      "id": "c39f8974555c8fbc",
+      "category": "Central Govt Jobs",
+      "title": "Combined Hindi Translators Examination, 2025: Declaration of Final Result",
+      "posted_date": "2026-12-14",
+      "source": "ssc.gov.in",
+      "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Final Result_Write-Up_CHTE_2025_14122026.pdf",
+      "type": "Result",
+      "org": "SSC",
+      "group": "Central Govt Jobs",
+      "state": "All India",
+      "exam": "SSC Hindi Translator"
+    },
+    {
+      "id": "7e7967ed4879556b",
+      "category": "Engineering & Medical Entrance",
+      "title": "Re-opening of Correction Window of NIFTEE-2027 for Category Correction for Eligible Scheduled Tribe(ST) Candidates of Himachal Pradesh-reg.",
+      "posted_date": "2026-12-14",
+      "source": "nta.ac.in",
+      "link": "https://nta.ac.in/Download/Notice/Notice_20261214165053.pdf",
+      "type": "Exam Date",
+      "org": "NTA",
+      "group": "Engineering & Medical Entrance",
+      "state": "All India",
+      "exam": "NIFT Entrance"
+    },
+    {
+      "id": "070493bf75bd8892",
+      "category": "Teaching & Research",
+      "title": "Re-opening of Correction Window for Category Correction for Eligible Candidates of Himachal Pradesh for Joint CSIR-UGC NET December 2026.",
+      "posted_date": "2026-12-14",
+      "source": "nta.ac.in",
+      "link": "https://nta.ac.in/Download/Notice/Notice_20261214174712.pdf",
+      "type": "Notice",
+      "org": "NTA",
+      "group": "Teaching & Research",
+      "state": "All India",
+      "exam": "CSIR-UGC NET"
+    },
+    {
+      "id": "04d38bf10df01989",
+      "category": "Engineering & Medical Entrance",
+      "title": "Advisory and Instructions on Updation of Aadhar Card/UDID Card/Category Certificate(EWS/SC/ST/OBC-NCL) before Filling of Online Application Form for CUET(PG) 2027-reg.",
+      "posted_date": "2026-12-14",
+      "source": "nta.ac.in",
+      "link": "https://nta.ac.in/Download/Notice/Notice_20261214205920.pdf",
+      "type": "Notice",
+      "org": "NTA",
+      "group": "Engineering & Medical Entrance",
+      "state": "All India",
+      "exam": "CUET"
+    },
     {
       "id": "c13daf1973781d35",
       "category": "Banking",
