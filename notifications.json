@@ -1,19 +1,19 @@
 {
   "is_sample": false,
   "schema": 2,
-  "generated_at": "2026-12-14T22:49:22+05:30",
+  "generated_at": "2026-12-15T19:02:49+05:30",
   "sources": [
     {
       "source": "nta.ac.in",
       "ok": true,
-      "found": 73,
-      "new": 3
+      "found": 70,
+      "new": 0
     },
     {
       "source": "ssc.gov.in",
       "ok": true,
       "found": 20,
-      "new": 1
+      "new": 3
     },
     {
       "source": "ibps.in",
@@ -22,6 +22,32 @@
     }
   ],
   "notifications": [
+    {
+      "id": "bd068013bcfbe8d4",
+      "category": "Central Govt Jobs",
+      "title": "Annual Departmental Typing (English/Hindi) &amp; Stenographer Skill Test (English/Hindi) (80/100/120 WPM) Examination, 2026 is to be held in the 1st week of March 2027 - WR Region",
+      "posted_date": "2026-12-15",
+      "source": "ssc.gov.in",
+      "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Dept_2026_Notice_from_SSC_WR_15142026.pdf",
+      "type": "Notice",
+      "org": "SSC",
+      "group": "Central Govt Jobs",
+      "state": "All India",
+      "exam": "SSC Departmental Exams"
+    },
+    {
+      "id": "993021db0ec92105",
+      "category": "Central Govt Jobs",
+      "title": "Sub Inspector in Delhi Police &amp; CAPFs Examination 2026 (Paper-I): Uploading of Tentative Answer Keys along with Candidates’ Response Sheet(s) and inviting challenges thereon.",
+      "posted_date": "2026-12-15",
+      "source": "ssc.gov.in",
+      "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/SICPO_2026_P1_Tentative_asnwer_key_15122026.pdf",
+      "type": "Answer Key",
+      "org": "SSC",
+      "group": "Central Govt Jobs",
+      "state": "All India",
+      "exam": "SSC CPO (SI)"
+    },
     {
       "id": "c39f8974555c8fbc",
       "category": "Central Govt Jobs",
@@ -47,6 +73,19 @@
       "group": "Engineering & Medical Entrance",
       "state": "All India",
       "exam": "NIFT Entrance"
+    },
+    {
+      "id": "3f919405e3438c5f",
+      "category": "Central Govt Jobs",
+      "title": "Updated Final Vacancy for Multi-Tasking(Non-Technical) and Havaldar (CBIC &amp; CBN) Examination 2025 (As on 14.12.2026)",
+      "posted_date": "2026-12-14",
+      "source": "ssc.gov.in",
+      "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/MTS_2026_updated final vacancy as on 14.12.2026.pdf",
+      "type": "Notice",
+      "org": "SSC",
+      "group": "Central Govt Jobs",
+      "state": "All India",
+      "exam": "SSC MTS"
     },
     {
       "id": "070493bf75bd8892",
@@ -1668,42 +1707,6 @@
       "source": "nta.ac.in",
       "link": "https://nta.ac.in/Download/Notice/Notice_20260916195948.pdf",
       "type": "Exam Date",
-      "org": "NTA",
-      "group": "Engineering & Medical Entrance",
-      "state": "All India"
-    },
-    {
-      "id": "cbbdbffd5baa1088",
-      "category": "Engineering & Medical Entrance",
-      "title": "EoI for Translation Reviewers and Corrigendum",
-      "posted_date": "2026-09-15",
-      "source": "nta.ac.in",
-      "link": "https://nta.ac.in/Download/Notice/Notice_20260915213027.pdf",
-      "type": "Notice",
-      "org": "NTA",
-      "group": "Engineering & Medical Entrance",
-      "state": "All India"
-    },
-    {
-      "id": "54024332ce5a54be",
-      "category": "Engineering & Medical Entrance",
-      "title": "EoI for Subject Matter Expert and Corrigendum",
-      "posted_date": "2026-09-15",
-      "source": "nta.ac.in",
-      "link": "https://nta.ac.in/Download/Notice/Notice_20260915212856.pdf",
-      "type": "Notice",
-      "org": "NTA",
-      "group": "Engineering & Medical Entrance",
-      "state": "All India"
-    },
-    {
-      "id": "0a0a9cd8f35e1826",
-      "category": "Engineering & Medical Entrance",
-      "title": "Relocation of NTA Office",
-      "posted_date": "2026-09-15",
-      "source": "nta.ac.in",
-      "link": "https://nta.ac.in/Download/Notice/Notice_20260915113220.pdf",
-      "type": "Notice",
       "org": "NTA",
       "group": "Engineering & Medical Entrance",
       "state": "All India"
