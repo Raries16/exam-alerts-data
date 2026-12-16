@@ -1,19 +1,19 @@
 {
   "is_sample": false,
   "schema": 2,
-  "generated_at": "2026-12-16T12:20:47+05:30",
+  "generated_at": "2026-12-16T23:28:40+05:30",
   "sources": [
     {
       "source": "nta.ac.in",
       "ok": true,
       "found": 69,
-      "new": 0
+      "new": 1
     },
     {
       "source": "ssc.gov.in",
       "ok": true,
-      "found": 10,
-      "new": 0
+      "found": 20,
+      "new": 2
     },
     {
       "source": "ibps.in",
@@ -22,6 +22,45 @@
     }
   ],
   "notifications": [
+    {
+      "id": "54ff0128ce6082cc",
+      "category": "Central Govt Jobs",
+      "title": "Senior Secretariat Assistant/ Upper Division Clerk Grade Limited Departmental Examination, 2025: Declaration of result of Paper-I of Part I (CBE) for evaluation of Paper-II (Written Examination).",
+      "posted_date": "2026-12-16",
+      "source": "ssc.gov.in",
+      "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/SSA LDCE 2025 CBE Writeup_16122026.pdf",
+      "type": "Result",
+      "org": "SSC",
+      "group": "Central Govt Jobs",
+      "state": "All India",
+      "exam": "SSC Departmental Exams"
+    },
+    {
+      "id": "4c579fd985c98ffc",
+      "category": "Central Govt Jobs",
+      "title": "Senior Secretariat Assistant/ Upper Division Clerk Grade Limited Departmental Examination, 2025 [Central Secretariat Clerical Service (CSCS) Cadre of Department of Personnel &amp; Training]: Declaration of result of Paper-I of Part I (CBE) for evaluation of Paper-II (Written Examination)",
+      "posted_date": "2026-12-16",
+      "source": "ssc.gov.in",
+      "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/SSA DoPT LDCE 2025 CBE Writeup.pdf",
+      "type": "Result",
+      "org": "SSC",
+      "group": "Central Govt Jobs",
+      "state": "All India",
+      "exam": "SSC Departmental Exams"
+    },
+    {
+      "id": "0068ea98dc24d584",
+      "category": "Engineering & Medical Entrance",
+      "title": "Advisory and Instructions on Updation of Aadhar Card/UDID Card/Category Certificate(EWS/SC/ST/OBC-NCL) before Filling of Online Application Form for CUET(PG) 2027-reg.",
+      "posted_date": "2026-12-16",
+      "source": "nta.ac.in",
+      "link": "https://nta.ac.in/Download/Notice/Notice_20261216132607.pdf",
+      "type": "Notice",
+      "org": "NTA",
+      "group": "Engineering & Medical Entrance",
+      "state": "All India",
+      "exam": "CUET"
+    },
     {
       "id": "bd068013bcfbe8d4",
       "category": "Central Govt Jobs",
