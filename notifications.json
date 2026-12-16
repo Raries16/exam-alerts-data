@@ -1,19 +1,19 @@
 {
   "is_sample": false,
   "schema": 2,
-  "generated_at": "2026-12-15T19:02:49+05:30",
+  "generated_at": "2026-12-16T12:20:47+05:30",
   "sources": [
     {
       "source": "nta.ac.in",
       "ok": true,
-      "found": 70,
+      "found": 69,
       "new": 0
     },
     {
       "source": "ssc.gov.in",
       "ok": true,
-      "found": 20,
-      "new": 3
+      "found": 10,
+      "new": 0
     },
     {
       "source": "ibps.in",
@@ -1685,31 +1685,6 @@
       "group": "Central Govt Jobs",
       "state": "All India",
       "exam": "SSC JE"
-    },
-    {
-      "id": "eff23a299823a479",
-      "category": "Central Govt Jobs",
-      "title": "Recruitment of Scientific Assistant in IMD through Junior Engineer Examination, 2026",
-      "posted_date": "2026-09-16",
-      "source": "ssc.gov.in",
-      "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/notice_16092026.pdf",
-      "type": "Jobs",
-      "org": "SSC",
-      "group": "Central Govt Jobs",
-      "state": "All India",
-      "exam": "SSC JE"
-    },
-    {
-      "id": "e46740651dff197a",
-      "category": "Engineering & Medical Entrance",
-      "title": "Publication of the Examination Calendar of the National Testing Agency (NTA) up to March 2027 - reg.",
-      "posted_date": "2026-09-16",
-      "source": "nta.ac.in",
-      "link": "https://nta.ac.in/Download/Notice/Notice_20260916195948.pdf",
-      "type": "Exam Date",
-      "org": "NTA",
-      "group": "Engineering & Medical Entrance",
-      "state": "All India"
     }
   ]
 }
