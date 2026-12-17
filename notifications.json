@@ -1,12 +1,12 @@
 {
   "is_sample": false,
   "schema": 2,
-  "generated_at": "2026-12-17T23:51:28+05:30",
+  "generated_at": "2026-12-18T03:58:08+05:30",
   "sources": [
     {
       "source": "nta.ac.in",
       "ok": true,
-      "found": 65,
+      "found": 62,
       "new": 0
     },
     {
@@ -16,9 +16,8 @@
     },
     {
       "source": "ibps.in",
-      "ok": true,
-      "found": 11,
-      "new": 6
+      "ok": false,
+      "error": "not allowed: could not reach robots.txt (SSLError) for https://www.ibps.in/index.php/crp-updates/"
     }
   ],
   "notifications": [
@@ -1683,45 +1682,6 @@
       "org": "NTA",
       "group": "Engineering & Medical Entrance",
       "state": "All India"
-    },
-    {
-      "id": "efce94a005e59800",
-      "category": "Engineering & Medical Entrance",
-      "title": "Declaration of Results NTA Scores of All India Ayush Post Graduate Entrance Test (AIAPGET) –2026 – reg.",
-      "posted_date": "2026-09-18",
-      "source": "nta.ac.in",
-      "link": "https://nta.ac.in/Download/Notice/Notice_20260918193820.pdf",
-      "type": "Result",
-      "org": "NTA",
-      "group": "Engineering & Medical Entrance",
-      "state": "All India",
-      "exam": "AIAPGET"
-    },
-    {
-      "id": "94d6614bf038ed65",
-      "category": "Teaching & Research",
-      "title": "Declaration of results of UGC-NET June 2026 Exam conducted on 09th and 10th September 2026 for English, Commerce and Sociology-reg.",
-      "posted_date": "2026-09-18",
-      "source": "nta.ac.in",
-      "link": "https://nta.ac.in/Download/Notice/Notice_20260918000302.pdf",
-      "type": "Result",
-      "org": "NTA",
-      "group": "Teaching & Research",
-      "state": "All India",
-      "exam": "UGC-NET"
-    },
-    {
-      "id": "408f82c69e5d944e",
-      "category": "Engineering & Medical Entrance",
-      "title": "Display of Final Answer Keys of All India Ayush Post Graduate",
-      "posted_date": "2026-09-18",
-      "source": "nta.ac.in",
-      "link": "https://nta.ac.in/Download/Notice/Notice_20260918174205.pdf",
-      "type": "Answer Key",
-      "org": "NTA",
-      "group": "Engineering & Medical Entrance",
-      "state": "All India",
-      "exam": "AIAPGET"
     }
   ]
 }
