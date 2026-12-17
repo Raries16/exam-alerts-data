@@ -1,19 +1,19 @@
 {
   "is_sample": false,
   "schema": 2,
-  "generated_at": "2026-12-16T23:28:40+05:30",
+  "generated_at": "2026-12-17T05:31:56+05:30",
   "sources": [
     {
       "source": "nta.ac.in",
       "ok": true,
-      "found": 69,
-      "new": 1
+      "found": 65,
+      "new": 0
     },
     {
       "source": "ssc.gov.in",
       "ok": true,
-      "found": 20,
-      "new": 2
+      "found": 10,
+      "new": 0
     },
     {
       "source": "ibps.in",
@@ -1647,83 +1647,6 @@
       "group": "Engineering & Medical Entrance",
       "state": "All India",
       "exam": "AIAPGET"
-    },
-    {
-      "id": "f3baf08b061ed954",
-      "category": "Teaching & Research",
-      "title": "Announcement of Date(s) for Study Webs of Active Learning for Young Aspiring Minds (SWAYAM) (July 2026 Semester) Exam-reg.",
-      "posted_date": "2026-09-17",
-      "source": "nta.ac.in",
-      "link": "https://nta.ac.in/Download/Notice/Notice_20260917165604.pdf",
-      "type": "Exam Date",
-      "org": "NTA",
-      "group": "Teaching & Research",
-      "state": "All India",
-      "exam": "SWAYAM"
-    },
-    {
-      "id": "c481f715ef5c1bff",
-      "category": "Teaching & Research",
-      "title": "Display of Final Answer Keys of UGC-NET June 2026 Exam conducted on 09th and 10th September 2026 for English, Commerce and Sociology – reg.",
-      "posted_date": "2026-09-17",
-      "source": "nta.ac.in",
-      "link": "https://nta.ac.in/Download/Notice/Notice_20260917231934.pdf",
-      "type": "Answer Key",
-      "org": "NTA",
-      "group": "Teaching & Research",
-      "state": "All India",
-      "exam": "UGC-NET"
-    },
-    {
-      "id": "7b720449b50e0b1d",
-      "category": "Teaching & Research",
-      "title": "UGC-NET Exam June-2026, (3) Subjects Category Wise Cut off Marks",
-      "posted_date": "2026-09-17",
-      "source": "nta.ac.in",
-      "link": "https://nta.ac.in/Download/Notice/Notice_20260917235839.pdf",
-      "type": "Result",
-      "org": "NTA",
-      "group": "Teaching & Research",
-      "state": "All India",
-      "exam": "UGC-NET"
-    },
-    {
-      "id": "39a583f799b574e0",
-      "category": "Engineering & Medical Entrance",
-      "title": "Procedure for Issuance of Duplicate Score Card-reg.",
-      "posted_date": "2026-09-17",
-      "source": "nta.ac.in",
-      "link": "https://nta.ac.in/Download/Notice/Notice_20260917191931.pdf",
-      "type": "Notice",
-      "org": "NTA",
-      "group": "Engineering & Medical Entrance",
-      "state": "All India"
-    },
-    {
-      "id": "24b00bcf0910adda",
-      "category": "Central Govt Jobs",
-      "title": "Grade 'C' Stenographers Limited Departmental Competitive Examination, 2025 : Uploading of Final Answer Key and Final Marks",
-      "posted_date": "2026-09-17",
-      "source": "ssc.gov.in",
-      "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/writeup_finalanswerkey_17092026.pdf",
-      "type": "Answer Key",
-      "org": "SSC",
-      "group": "Central Govt Jobs",
-      "state": "All India",
-      "exam": "SSC Departmental Exams"
-    },
-    {
-      "id": "215fb8fae078220d",
-      "category": "Central Govt Jobs",
-      "title": "Important Notice - Junior Engineer Examination, 2026",
-      "posted_date": "2026-09-17",
-      "source": "ssc.gov.in",
-      "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/English_JE_17092026.pdf",
-      "type": "Notice",
-      "org": "SSC",
-      "group": "Central Govt Jobs",
-      "state": "All India",
-      "exam": "SSC JE"
     }
   ]
 }
