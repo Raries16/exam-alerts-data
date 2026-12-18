@@ -1,7 +1,7 @@
 {
   "is_sample": false,
   "schema": 2,
-  "generated_at": "2026-12-18T03:58:08+05:30",
+  "generated_at": "2026-12-18T13:35:17+05:30",
   "sources": [
     {
       "source": "nta.ac.in",
@@ -16,11 +16,25 @@
     },
     {
       "source": "ibps.in",
-      "ok": false,
-      "error": "not allowed: could not reach robots.txt (SSLError) for https://www.ibps.in/index.php/crp-updates/"
+      "ok": true,
+      "found": 12,
+      "new": 1
     }
   ],
   "notifications": [
+    {
+      "id": "52f8ad9290c45f2b",
+      "category": "Banking",
+      "title": "Link for Capturing Aadhaar Consent / Aadhaar Number for CRP-RRBs-XV-Officers Scale-I, II, III",
+      "posted_date": "2026-12-18",
+      "source": "ibps.in",
+      "link": "https://ibpsreg.ibps.in/rrbxvaug26/dcad_dec26/",
+      "type": "Notice",
+      "org": "IBPS",
+      "group": "Banking",
+      "state": "All India",
+      "exam": "IBPS RRB"
+    },
     {
       "id": "55122c30b52feb97",
       "category": "Banking",
