@@ -1,13 +1,13 @@
 {
   "is_sample": false,
   "schema": 2,
-  "generated_at": "2026-12-18T13:35:17+05:30",
+  "generated_at": "2026-12-18T20:28:16+05:30",
   "sources": [
     {
       "source": "nta.ac.in",
       "ok": true,
-      "found": 62,
-      "new": 0
+      "found": 63,
+      "new": 1
     },
     {
       "source": "ssc.gov.in",
@@ -17,8 +17,8 @@
     {
       "source": "ibps.in",
       "ok": true,
-      "found": 12,
-      "new": 1
+      "found": 13,
+      "new": 0
     }
   ],
   "notifications": [
@@ -34,6 +34,19 @@
       "group": "Banking",
       "state": "All India",
       "exam": "IBPS RRB"
+    },
+    {
+      "id": "042e34db6b89472a",
+      "category": "Teaching & Research",
+      "title": "Schedule of UGC-NET December 2026 Examination to be held on 21 December 2026-reg.",
+      "posted_date": "2026-12-18",
+      "source": "nta.ac.in",
+      "link": "https://nta.ac.in/Download/Notice/Notice_20261218185711.pdf",
+      "type": "Exam Date",
+      "org": "NTA",
+      "group": "Teaching & Research",
+      "state": "All India",
+      "exam": "UGC-NET"
     },
     {
       "id": "55122c30b52feb97",
