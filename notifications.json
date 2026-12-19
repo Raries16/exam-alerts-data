@@ -1,7 +1,7 @@
 {
   "is_sample": false,
   "schema": 2,
-  "generated_at": "2026-12-18T20:28:16+05:30",
+  "generated_at": "2026-12-19T20:27:50+05:30",
   "sources": [
     {
       "source": "nta.ac.in",
@@ -17,11 +17,24 @@
     {
       "source": "ibps.in",
       "ok": true,
-      "found": 13,
+      "found": 11,
       "new": 0
     }
   ],
   "notifications": [
+    {
+      "id": "19abb52f3027d31c",
+      "category": "Teaching & Research",
+      "title": "Schedule of UGC-NET December 2026 Examination to be held on 21 December 2026-reg.",
+      "posted_date": "2026-12-19",
+      "source": "nta.ac.in",
+      "link": "https://nta.ac.in/Download/Notice/Notice_20261219151550.pdf",
+      "type": "Exam Date",
+      "org": "NTA",
+      "group": "Teaching & Research",
+      "state": "All India",
+      "exam": "UGC-NET"
+    },
     {
       "id": "52f8ad9290c45f2b",
       "category": "Banking",
