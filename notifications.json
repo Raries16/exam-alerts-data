@@ -1,13 +1,13 @@
 {
   "is_sample": false,
   "schema": 2,
-  "generated_at": "2026-12-19T20:27:50+05:30",
+  "generated_at": "2026-12-20T00:35:25+05:30",
   "sources": [
     {
       "source": "nta.ac.in",
       "ok": true,
       "found": 63,
-      "new": 1
+      "new": 0
     },
     {
       "source": "ssc.gov.in",
@@ -18,10 +18,22 @@
       "source": "ibps.in",
       "ok": true,
       "found": 11,
-      "new": 0
+      "new": 1
     }
   ],
   "notifications": [
+    {
+      "id": "e7238d670a033db7",
+      "category": "Banking",
+      "title": "Online Main Exam Call Letter for CRP-CSA-XVI",
+      "posted_date": "2026-12-19",
+      "source": "ibps.in",
+      "link": "https://www.ibps.in/index.php/clerical-cadre-xvi/",
+      "type": "Admit Card",
+      "org": "IBPS",
+      "group": "Banking",
+      "state": "All India"
+    },
     {
       "id": "19abb52f3027d31c",
       "category": "Teaching & Research",
