@@ -1,13 +1,13 @@
 {
   "is_sample": false,
   "schema": 2,
-  "generated_at": "2026-12-20T18:19:55+05:30",
+  "generated_at": "2026-12-21T02:59:46+05:30",
   "sources": [
     {
       "source": "nta.ac.in",
       "ok": true,
-      "found": 65,
-      "new": 2
+      "found": 64,
+      "new": 0
     },
     {
       "source": "ssc.gov.in",
@@ -17,7 +17,7 @@
     {
       "source": "ibps.in",
       "ok": true,
-      "found": 10,
+      "found": 9,
       "new": 0
     }
   ],
@@ -1723,44 +1723,6 @@
       "group": "Central Govt Jobs",
       "state": "All India",
       "exam": "SSC Stenographer"
-    },
-    {
-      "id": "fcf8adc47e146083",
-      "category": "Central Govt Jobs",
-      "title": "Information regarding the city of examination and Admission Certificate for the candidates of Combined Graduate level Examination, 2026 (Tier-I)",
-      "posted_date": "2026-09-21",
-      "source": "ssc.gov.in",
-      "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/cgle_2026_city_live_21092026.pdf",
-      "type": "Admit Card",
-      "org": "SSC",
-      "group": "Central Govt Jobs",
-      "state": "All India",
-      "exam": "SSC CGL"
-    },
-    {
-      "id": "df7df6d9205e239e",
-      "category": "Central Govt Jobs",
-      "title": "Combined Hindi Translators Examination, 2026: Uploading of Tentative Answer Key(s) along with Candidates’ Response Sheet(s)",
-      "posted_date": "2026-09-21",
-      "source": "ssc.gov.in",
-      "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/writeup_21092026.pdf",
-      "type": "Answer Key",
-      "org": "SSC",
-      "group": "Central Govt Jobs",
-      "state": "All India",
-      "exam": "SSC Hindi Translator"
-    },
-    {
-      "id": "1a2aa29de6797d4a",
-      "category": "Engineering & Medical Entrance",
-      "title": "Affidavit filed on behalf of the Union of India before the Hon’ble Supreme Court of India, on 16th September in the matter relating to W.P. no. 651/2026 published in compliance with the Hon’ble Supreme Court’s Order dated 18.09.2026",
-      "posted_date": "2026-09-21",
-      "source": "nta.ac.in",
-      "link": "https://nta.ac.in/Download/Notice/Notice_20260921194816.pdf",
-      "type": "Notice",
-      "org": "NTA",
-      "group": "Engineering & Medical Entrance",
-      "state": "All India"
     }
   ]
 }
