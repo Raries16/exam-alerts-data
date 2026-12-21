@@ -1,13 +1,13 @@
 {
   "is_sample": false,
   "schema": 2,
-  "generated_at": "2026-12-21T02:59:46+05:30",
+  "generated_at": "2026-12-21T22:40:56+05:30",
   "sources": [
     {
       "source": "nta.ac.in",
       "ok": true,
-      "found": 64,
-      "new": 0
+      "found": 66,
+      "new": 2
     },
     {
       "source": "ssc.gov.in",
@@ -16,12 +16,37 @@
     },
     {
       "source": "ibps.in",
-      "ok": true,
-      "found": 9,
-      "new": 0
+      "ok": false,
+      "error": "not allowed: could not reach robots.txt (SSLError) for https://www.ibps.in/index.php/crp-updates/"
     }
   ],
   "notifications": [
+    {
+      "id": "51fbbbace4c7f8c3",
+      "category": "Engineering & Medical Entrance",
+      "title": "Advance Intimation for Allotment of Examination City and Facility for PwBD/PwD candidates to submit scribe details for NIFTEE-2027 - reg.",
+      "posted_date": "2026-12-21",
+      "source": "nta.ac.in",
+      "link": "https://nta.ac.in/Download/Notice/Notice_20261221170648.pdf",
+      "type": "Admit Card",
+      "org": "NTA",
+      "group": "Engineering & Medical Entrance",
+      "state": "All India",
+      "exam": "NIFT Entrance"
+    },
+    {
+      "id": "4a550c0be8647a02",
+      "category": "Defence",
+      "title": "Advance Information of Examination City Allotted to the applicants of the Common Entrance Examination for Army Cadet College (ACC) (10+2) / ACC (Graduate) – January 2027 - reg",
+      "posted_date": "2026-12-21",
+      "source": "nta.ac.in",
+      "link": "https://nta.ac.in/Download/Notice/Notice_20261221181802.pdf",
+      "type": "Admit Card",
+      "org": "NTA",
+      "group": "Defence",
+      "state": "All India",
+      "exam": "Army Cadet College"
+    },
     {
       "id": "937fc480d8baa7ed",
       "category": "Teaching & Research",
