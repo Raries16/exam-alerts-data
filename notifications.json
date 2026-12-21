@@ -1,13 +1,13 @@
 {
   "is_sample": false,
   "schema": 2,
-  "generated_at": "2026-12-21T22:40:56+05:30",
+  "generated_at": "2026-12-22T05:18:01+05:30",
   "sources": [
     {
       "source": "nta.ac.in",
       "ok": true,
-      "found": 66,
-      "new": 2
+      "found": 67,
+      "new": 1
     },
     {
       "source": "ssc.gov.in",
@@ -16,11 +16,37 @@
     },
     {
       "source": "ibps.in",
-      "ok": false,
-      "error": "not allowed: could not reach robots.txt (SSLError) for https://www.ibps.in/index.php/crp-updates/"
+      "ok": true,
+      "found": 10,
+      "new": 1
     }
   ],
   "notifications": [
+    {
+      "id": "9682750c84d94f08",
+      "category": "Banking",
+      "title": "Online Exam Call Letter for Direct Recruitment of Server Administrator, Assistant & Programming Assistant on Regular Basis",
+      "posted_date": "2026-12-21",
+      "source": "ibps.in",
+      "link": "https://www.ibps.in/index.php/careers/",
+      "type": "Admit Card",
+      "org": "IBPS",
+      "group": "Banking",
+      "state": "All India"
+    },
+    {
+      "id": "5700a516887f833a",
+      "category": "Engineering & Medical Entrance",
+      "title": "Inviting Online Application Forms for the Common University Entrance Test [CUET (PG)] – 2027 for Admission to Postgraduate Programmes into Central Universities and Other Participating Universities / Institutions / Organizations / Autonomous Colleges – reg.",
+      "posted_date": "2026-12-21",
+      "source": "nta.ac.in",
+      "link": "https://nta.ac.in/Download/Notice/Notice_20261221224400.pdf",
+      "type": "Jobs",
+      "org": "NTA",
+      "group": "Engineering & Medical Entrance",
+      "state": "All India",
+      "exam": "CUET"
+    },
     {
       "id": "51fbbbace4c7f8c3",
       "category": "Engineering & Medical Entrance",
