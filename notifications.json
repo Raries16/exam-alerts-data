@@ -1,13 +1,13 @@
 {
   "is_sample": false,
   "schema": 2,
-  "generated_at": "2026-12-22T20:07:53+05:30",
+  "generated_at": "2026-12-23T02:03:50+05:30",
   "sources": [
     {
       "source": "nta.ac.in",
       "ok": true,
       "found": 68,
-      "new": 1
+      "new": 0
     },
     {
       "source": "ssc.gov.in",
@@ -17,7 +17,7 @@
     {
       "source": "ibps.in",
       "ok": true,
-      "found": 10,
+      "found": 9,
       "new": 0
     }
   ],
@@ -1761,32 +1761,6 @@
       "group": "Teaching & Research",
       "state": "All India",
       "exam": "UGC-NET"
-    },
-    {
-      "id": "fbd6374c6758e0ba",
-      "category": "Central Govt Jobs",
-      "title": "Stenographer Grade C and D Examination 2026, Addendum: Mandatory use of Mangal Font in Hindi Typing/Skill Test for Stenographer Grade ‘C’ and ‘D’ Examination-2026",
-      "posted_date": "2026-09-23",
-      "source": "ssc.gov.in",
-      "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/addendum_23092026.pdf",
-      "type": "Notice",
-      "org": "SSC",
-      "group": "Central Govt Jobs",
-      "state": "All India",
-      "exam": "SSC Stenographer"
-    },
-    {
-      "id": "d1b5fdd30046a58a",
-      "category": "Central Govt Jobs",
-      "title": "Stenographer Grade C and D Examination 2026 : Uploading of Tentative Answer Keys along with Candidates’ Response Sheet(s) and inviting challenges thereon",
-      "posted_date": "2026-09-23",
-      "source": "ssc.gov.in",
-      "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Approved_WriteUp_23092026.pdf",
-      "type": "Answer Key",
-      "org": "SSC",
-      "group": "Central Govt Jobs",
-      "state": "All India",
-      "exam": "SSC Stenographer"
     }
   ]
 }
