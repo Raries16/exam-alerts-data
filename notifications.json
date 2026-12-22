@@ -1,12 +1,12 @@
 {
   "is_sample": false,
   "schema": 2,
-  "generated_at": "2026-12-22T05:18:01+05:30",
+  "generated_at": "2026-12-22T20:07:53+05:30",
   "sources": [
     {
       "source": "nta.ac.in",
       "ok": true,
-      "found": 67,
+      "found": 68,
       "new": 1
     },
     {
@@ -18,10 +18,23 @@
       "source": "ibps.in",
       "ok": true,
       "found": 10,
-      "new": 1
+      "new": 0
     }
   ],
   "notifications": [
+    {
+      "id": "a3175b7a61a4ae1c",
+      "category": "Engineering & Medical Entrance",
+      "title": "Re-opening of Correction Window for Category Correction for Eligible Candidates of Himachal Pradesh for JEE (Main) - 2027 (Session 1)",
+      "posted_date": "2026-12-22",
+      "source": "nta.ac.in",
+      "link": "https://nta.ac.in/Download/Notice/Notice_20261222164757.pdf",
+      "type": "Notice",
+      "org": "NTA",
+      "group": "Engineering & Medical Entrance",
+      "state": "All India",
+      "exam": "JEE Main"
+    },
     {
       "id": "9682750c84d94f08",
       "category": "Banking",
