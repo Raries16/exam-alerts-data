@@ -1,7 +1,7 @@
 {
   "is_sample": false,
   "schema": 2,
-  "generated_at": "2026-12-23T02:03:50+05:30",
+  "generated_at": "2026-12-23T20:40:35+05:30",
   "sources": [
     {
       "source": "nta.ac.in",
@@ -17,11 +17,35 @@
     {
       "source": "ibps.in",
       "ok": true,
-      "found": 9,
-      "new": 0
+      "found": 12,
+      "new": 2
     }
   ],
   "notifications": [
+    {
+      "id": "ed1e133e97df5784",
+      "category": "Banking",
+      "title": "Updated Vacancies as on 23.12.2026 for Common Recruitment Process for CRP-CSA-XVI",
+      "posted_date": "2026-12-23",
+      "source": "ibps.in",
+      "link": "https://www.ibps.in/wp-content/uploads/Annexure_Corrigendum_23.12.2026.pdf",
+      "type": "Notice",
+      "org": "IBPS",
+      "group": "Banking",
+      "state": "All India"
+    },
+    {
+      "id": "61d4ac3198c1a54c",
+      "category": "Banking",
+      "title": "Corrigendum dated 23.12.2026 in connection with CRP-CSA-XVI",
+      "posted_date": "2026-12-23",
+      "source": "ibps.in",
+      "link": "https://www.ibps.in/wp-content/uploads/Corrigendum-CRP-CSA_XVI_23.12.2026.pdf",
+      "type": "Notice",
+      "org": "IBPS",
+      "group": "Banking",
+      "state": "All India"
+    },
     {
       "id": "a3175b7a61a4ae1c",
       "category": "Engineering & Medical Entrance",
