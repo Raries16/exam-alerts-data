@@ -1,13 +1,13 @@
 {
   "is_sample": false,
   "schema": 2,
-  "generated_at": "2026-12-24T02:23:35+05:30",
+  "generated_at": "2026-12-24T21:09:05+05:30",
   "sources": [
     {
       "source": "nta.ac.in",
       "ok": true,
-      "found": 67,
-      "new": 1
+      "found": 69,
+      "new": 2
     },
     {
       "source": "ssc.gov.in",
@@ -17,11 +17,48 @@
     {
       "source": "ibps.in",
       "ok": true,
-      "found": 11,
-      "new": 0
+      "found": 14,
+      "new": 1
     }
   ],
   "notifications": [
+    {
+      "id": "eecb9ad9620822cf",
+      "category": "Engineering & Medical Entrance",
+      "title": "Introduction of \"My NTA Profile\" – One Registration for Every NTA Examination-reg.",
+      "posted_date": "2026-12-24",
+      "source": "nta.ac.in",
+      "link": "https://nta.ac.in/Download/Notice/Notice_20261224185152.pdf",
+      "type": "Notice",
+      "org": "NTA",
+      "group": "Engineering & Medical Entrance",
+      "state": "All India"
+    },
+    {
+      "id": "e2214c12dc9b4699",
+      "category": "Banking",
+      "title": "Link for Capturing Aadhaar Consent / Aadhaar Number for CRP-CSA-XVI",
+      "posted_date": "2026-12-24",
+      "source": "ibps.in",
+      "link": "https://ibpsreg.ibps.in/csaxvijul26/dcaadh_dec26/",
+      "type": "Notice",
+      "org": "IBPS",
+      "group": "Banking",
+      "state": "All India"
+    },
+    {
+      "id": "884ffd9f621d1ce3",
+      "category": "Engineering & Medical Entrance",
+      "title": "Facility to withdraw candidature with partial refund of application fee - JEE (Main) 2027-(Session 1) - reg.",
+      "posted_date": "2026-12-24",
+      "source": "nta.ac.in",
+      "link": "https://nta.ac.in/Download/Notice/Notice_20261224183448.pdf",
+      "type": "Notice",
+      "org": "NTA",
+      "group": "Engineering & Medical Entrance",
+      "state": "All India",
+      "exam": "JEE Main"
+    },
     {
       "id": "ed1e133e97df5784",
       "category": "Banking",
