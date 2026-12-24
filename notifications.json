@@ -1,13 +1,13 @@
 {
   "is_sample": false,
   "schema": 2,
-  "generated_at": "2026-12-24T21:09:05+05:30",
+  "generated_at": "2026-12-25T02:45:48+05:30",
   "sources": [
     {
       "source": "nta.ac.in",
       "ok": true,
-      "found": 69,
-      "new": 2
+      "found": 68,
+      "new": 0
     },
     {
       "source": "ssc.gov.in",
@@ -17,8 +17,8 @@
     {
       "source": "ibps.in",
       "ok": true,
-      "found": 14,
-      "new": 1
+      "found": 12,
+      "new": 0
     }
   ],
   "notifications": [
@@ -1770,32 +1770,6 @@
       "org": "SSC",
       "group": "Central Govt Jobs",
       "state": "All India"
-    },
-    {
-      "id": "91870fd5a7ea943b",
-      "category": "Teaching & Research",
-      "title": "Issuance of Certificates for Joint CSIR-UGC NET June 2026, Examination.",
-      "posted_date": "2026-09-25",
-      "source": "nta.ac.in",
-      "link": "https://nta.ac.in/Download/Notice/Notice_20260925215817.pdf",
-      "type": "Notice",
-      "org": "NTA",
-      "group": "Teaching & Research",
-      "state": "All India",
-      "exam": "CSIR-UGC NET"
-    },
-    {
-      "id": "44064588fc068de7",
-      "category": "Central Govt Jobs",
-      "title": "Important Notice- Grade 'C' Stenographers Limited Departmental Competitive Examination, 2025",
-      "posted_date": "2026-09-25",
-      "source": "ssc.gov.in",
-      "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/notice_25092026.pdf",
-      "type": "Notice",
-      "org": "SSC",
-      "group": "Central Govt Jobs",
-      "state": "All India",
-      "exam": "SSC Departmental Exams"
     }
   ]
 }
