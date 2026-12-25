@@ -1,13 +1,13 @@
 {
   "is_sample": false,
   "schema": 2,
-  "generated_at": "2026-12-25T02:45:48+05:30",
+  "generated_at": "2026-12-25T21:59:50+05:30",
   "sources": [
     {
       "source": "nta.ac.in",
       "ok": true,
       "found": 68,
-      "new": 0
+      "new": 1
     },
     {
       "source": "ssc.gov.in",
@@ -22,6 +22,18 @@
     }
   ],
   "notifications": [
+    {
+      "id": "72b356d7a29cb967",
+      "category": "Engineering & Medical Entrance",
+      "title": "Introduction of \"My NTA Profile\" – One Registration for Every NTA Examination-reg.",
+      "posted_date": "2026-12-25",
+      "source": "nta.ac.in",
+      "link": "https://nta.ac.in/Download/Notice/Notice_20261225195503.pdf",
+      "type": "Notice",
+      "org": "NTA",
+      "group": "Engineering & Medical Entrance",
+      "state": "All India"
+    },
     {
       "id": "eecb9ad9620822cf",
       "category": "Engineering & Medical Entrance",
