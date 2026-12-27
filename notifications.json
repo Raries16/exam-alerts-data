@@ -1,13 +1,13 @@
 {
   "is_sample": false,
   "schema": 2,
-  "generated_at": "2026-12-25T21:59:50+05:30",
+  "generated_at": "2026-12-27T22:27:08+05:30",
   "sources": [
     {
       "source": "nta.ac.in",
       "ok": true,
-      "found": 68,
-      "new": 1
+      "found": 70,
+      "new": 2
     },
     {
       "source": "ssc.gov.in",
@@ -17,11 +17,37 @@
     {
       "source": "ibps.in",
       "ok": true,
-      "found": 12,
+      "found": 9,
       "new": 0
     }
   ],
   "notifications": [
+    {
+      "id": "b7046d88aa9a5d52",
+      "category": "Teaching & Research",
+      "title": "Advance City Intimation Slip for the Candidates of Course Code IMB26_MG250 – SWAYAM July 2026 Semester Examination – reg",
+      "posted_date": "2026-12-27",
+      "source": "nta.ac.in",
+      "link": "https://nta.ac.in/Download/Notice/Notice_20261227220512.pdf",
+      "type": "Admit Card",
+      "org": "NTA",
+      "group": "Teaching & Research",
+      "state": "All India",
+      "exam": "SWAYAM"
+    },
+    {
+      "id": "39b18b9a551f597d",
+      "category": "Teaching & Research",
+      "title": "Display of Provisional Answer Key(s) and question Paper with recorded Responses for inviting challenges to the Provisional Answer Key(s) of UGC-NET December 2026 Exam",
+      "posted_date": "2026-12-27",
+      "source": "nta.ac.in",
+      "link": "https://nta.ac.in/Download/Notice/Notice_20261227162701.pdf",
+      "type": "Answer Key",
+      "org": "NTA",
+      "group": "Teaching & Research",
+      "state": "All India",
+      "exam": "UGC-NET"
+    },
     {
       "id": "72b356d7a29cb967",
       "category": "Engineering & Medical Entrance",
