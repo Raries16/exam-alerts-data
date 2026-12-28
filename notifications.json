@@ -1,12 +1,12 @@
 {
   "is_sample": false,
   "schema": 2,
-  "generated_at": "2026-12-27T22:27:08+05:30",
+  "generated_at": "2026-12-29T02:16:08+05:30",
   "sources": [
     {
       "source": "nta.ac.in",
       "ok": true,
-      "found": 70,
+      "found": 72,
       "new": 2
     },
     {
@@ -17,11 +17,37 @@
     {
       "source": "ibps.in",
       "ok": true,
-      "found": 9,
+      "found": 7,
       "new": 0
     }
   ],
   "notifications": [
+    {
+      "id": "375cdb646aebd4a8",
+      "category": "Management",
+      "title": "Correction in the particulars of online Application Form of Common Management Admission Test (CMAT) - 2027-reg.",
+      "posted_date": "2026-12-28",
+      "source": "nta.ac.in",
+      "link": "https://nta.ac.in/Download/Notice/Notice_20261228183106.pdf",
+      "type": "Notice",
+      "org": "NTA",
+      "group": "Management",
+      "state": "All India",
+      "exam": "CMAT"
+    },
+    {
+      "id": "08adb0bc53ff78db",
+      "category": "Defence",
+      "title": "Release of Admit Cards for Common Entrance Examination for Army Cadet College ACC (10+2) / ACC(Graduate) – January 2027- Reg.",
+      "posted_date": "2026-12-28",
+      "source": "nta.ac.in",
+      "link": "https://nta.ac.in/Download/Notice/Notice_20261228203515.pdf",
+      "type": "Admit Card",
+      "org": "NTA",
+      "group": "Defence",
+      "state": "All India",
+      "exam": "Army Cadet College"
+    },
     {
       "id": "b7046d88aa9a5d52",
       "category": "Teaching & Research",
