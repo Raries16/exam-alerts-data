@@ -1,13 +1,13 @@
 {
   "is_sample": false,
   "schema": 2,
-  "generated_at": "2026-12-29T02:16:08+05:30",
+  "generated_at": "2026-12-30T01:56:06+05:30",
   "sources": [
     {
       "source": "nta.ac.in",
       "ok": true,
-      "found": 72,
-      "new": 2
+      "found": 73,
+      "new": 1
     },
     {
       "source": "ssc.gov.in",
@@ -17,11 +17,23 @@
     {
       "source": "ibps.in",
       "ok": true,
-      "found": 7,
+      "found": 6,
       "new": 0
     }
   ],
   "notifications": [
+    {
+      "id": "e4098dd9ff2e73dd",
+      "category": "Engineering & Medical Entrance",
+      "title": "Affidavit Dated 11.12.2026 filed in the Supreme Court in W.P. (C) 651/2026",
+      "posted_date": "2026-12-29",
+      "source": "nta.ac.in",
+      "link": "https://nta.ac.in/Download/Notice/Notice_20261229184409.pdf",
+      "type": "Notice",
+      "org": "NTA",
+      "group": "Engineering & Medical Entrance",
+      "state": "All India"
+    },
     {
       "id": "375cdb646aebd4a8",
       "category": "Management",
