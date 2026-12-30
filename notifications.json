@@ -1,13 +1,13 @@
 {
   "is_sample": false,
   "schema": 2,
-  "generated_at": "2026-12-30T22:00:42+05:30",
+  "generated_at": "2026-12-31T03:56:44+05:30",
   "sources": [
     {
       "source": "nta.ac.in",
       "ok": true,
       "found": 78,
-      "new": 5
+      "new": 0
     },
     {
       "source": "ssc.gov.in",
@@ -16,8 +16,9 @@
     },
     {
       "source": "ibps.in",
-      "ok": false,
-      "error": "not allowed: could not reach robots.txt (SSLError) for https://www.ibps.in/index.php/crp-updates/"
+      "ok": true,
+      "found": 3,
+      "new": 0
     }
   ],
   "notifications": [
@@ -1868,44 +1869,6 @@
       "group": "Teaching & Research",
       "state": "All India",
       "exam": "NITTT"
-    },
-    {
-      "id": "c233e85be3139964",
-      "category": "Central Govt Jobs",
-      "title": "Cancellation Notice for the post of 'Junior Technical Officer', Post Code KK13526, advertised under Selection Posts Examination, Phase-XIV/2026",
-      "posted_date": "2026-10-01",
-      "source": "ssc.gov.in",
-      "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_KK13526_01102026.pdf",
-      "type": "Notice",
-      "org": "SSC",
-      "group": "Central Govt Jobs",
-      "state": "All India",
-      "exam": "SSC Selection Posts"
-    },
-    {
-      "id": "7268ac12d7e0bbcb",
-      "category": "Central Govt Jobs",
-      "title": "Cancellation Notice for the post of 'Agriculture Assistant', Post Code KK11426, advertised under Selection Posts Examination, Phase-XIV/2026",
-      "posted_date": "2026-10-01",
-      "source": "ssc.gov.in",
-      "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_KK11426_01102026.pdf",
-      "type": "Notice",
-      "org": "SSC",
-      "group": "Central Govt Jobs",
-      "state": "All India",
-      "exam": "SSC Selection Posts"
-    },
-    {
-      "id": "2e1bb873c16fb12a",
-      "category": "Central Govt Jobs",
-      "title": "Important Notice - Schedule of Examinations",
-      "posted_date": "2026-10-01",
-      "source": "ssc.gov.in",
-      "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_01102026.pdf",
-      "type": "Exam Date",
-      "org": "SSC",
-      "group": "Central Govt Jobs",
-      "state": "All India"
     }
   ]
 }
