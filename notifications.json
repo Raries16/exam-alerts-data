@@ -1,13 +1,13 @@
 {
   "is_sample": false,
   "schema": 2,
-  "generated_at": "2026-12-30T01:56:06+05:30",
+  "generated_at": "2026-12-30T22:00:42+05:30",
   "sources": [
     {
       "source": "nta.ac.in",
       "ok": true,
-      "found": 73,
-      "new": 1
+      "found": 78,
+      "new": 5
     },
     {
       "source": "ssc.gov.in",
@@ -16,12 +16,72 @@
     },
     {
       "source": "ibps.in",
-      "ok": true,
-      "found": 6,
-      "new": 0
+      "ok": false,
+      "error": "not allowed: could not reach robots.txt (SSLError) for https://www.ibps.in/index.php/crp-updates/"
     }
   ],
   "notifications": [
+    {
+      "id": "b2b5fbfda5a0ffa6",
+      "category": "Engineering & Medical Entrance",
+      "title": "Affidavit Dated 28.05.2026 of NTA in WPC No.651 of 2026 before Supreme Court",
+      "posted_date": "2026-12-30",
+      "source": "nta.ac.in",
+      "link": "https://nta.ac.in/Download/Notice/Notice_20261230211416.pdf",
+      "type": "Notice",
+      "org": "NTA",
+      "group": "Engineering & Medical Entrance",
+      "state": "All India"
+    },
+    {
+      "id": "ac9f53eb032e9033",
+      "category": "Engineering & Medical Entrance",
+      "title": "Compliance Affidavit Dated 03.08.2026 of UOI in WPC No.651 of 2026 before Supreme Court.",
+      "posted_date": "2026-12-30",
+      "source": "nta.ac.in",
+      "link": "https://nta.ac.in/Download/Notice/Notice_20261230211240.pdf",
+      "type": "Notice",
+      "org": "NTA",
+      "group": "Engineering & Medical Entrance",
+      "state": "All India"
+    },
+    {
+      "id": "9c316e9482a401db",
+      "category": "Engineering & Medical Entrance",
+      "title": "Advance Intimation of Examination City allotted to the Applicants of the Joint Entrance Examination (Main) 2027 - (Session 1) examination - reg.",
+      "posted_date": "2026-12-30",
+      "source": "nta.ac.in",
+      "link": "https://nta.ac.in/Download/Notice/Notice_20261230203620.pdf",
+      "type": "Admit Card",
+      "org": "NTA",
+      "group": "Engineering & Medical Entrance",
+      "state": "All India",
+      "exam": "JEE Main"
+    },
+    {
+      "id": "4f68971c05f80d3e",
+      "category": "Engineering & Medical Entrance",
+      "title": "Affidavit Dated 28.05.2026 of Dr. K. Radhakrishnan in WPC No.651 of 2026 before Supreme Court",
+      "posted_date": "2026-12-30",
+      "source": "nta.ac.in",
+      "link": "https://nta.ac.in/Download/Notice/Notice_20261230211502.pdf",
+      "type": "Notice",
+      "org": "NTA",
+      "group": "Engineering & Medical Entrance",
+      "state": "All India"
+    },
+    {
+      "id": "1b5889a3426e0f74",
+      "category": "Engineering & Medical Entrance",
+      "title": "DOPT Affidavit Dated 05.10.2026 in WPC No. 651 of 2026 before Supreme Court.",
+      "posted_date": "2026-12-30",
+      "source": "nta.ac.in",
+      "link": "https://nta.ac.in/Download/Notice/Notice_20261230211053.pdf",
+      "type": "Notice",
+      "org": "NTA",
+      "group": "Engineering & Medical Entrance",
+      "state": "All India"
+    },
     {
       "id": "e4098dd9ff2e73dd",
       "category": "Engineering & Medical Entrance",
