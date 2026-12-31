@@ -1,13 +1,13 @@
 {
   "is_sample": false,
   "schema": 2,
-  "generated_at": "2026-12-31T03:56:44+05:30",
+  "generated_at": "2026-12-31T16:08:04+05:30",
   "sources": [
     {
       "source": "nta.ac.in",
       "ok": true,
-      "found": 78,
-      "new": 0
+      "found": 79,
+      "new": 1
     },
     {
       "source": "ssc.gov.in",
@@ -17,11 +17,24 @@
     {
       "source": "ibps.in",
       "ok": true,
-      "found": 3,
+      "found": 4,
       "new": 0
     }
   ],
   "notifications": [
+    {
+      "id": "97f2ce4cff6a9b64",
+      "category": "Defence",
+      "title": "Display of OMR Answer Sheets, Recorded Responses and Provisional Answer Keys of the RMSCET December-2026",
+      "posted_date": "2026-12-31",
+      "source": "nta.ac.in",
+      "link": "https://nta.ac.in/Download/Notice/Notice_20261231151433.pdf",
+      "type": "Answer Key",
+      "org": "NTA",
+      "group": "Defence",
+      "state": "All India",
+      "exam": "Military School (RMS CET)"
+    },
     {
       "id": "b2b5fbfda5a0ffa6",
       "category": "Engineering & Medical Entrance",
