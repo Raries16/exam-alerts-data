@@ -1,13 +1,13 @@
 {
   "is_sample": false,
   "schema": 2,
-  "generated_at": "2026-12-31T16:08:04+05:30",
+  "generated_at": "2027-01-01T00:07:59+05:30",
   "sources": [
     {
       "source": "nta.ac.in",
       "ok": true,
-      "found": 79,
-      "new": 1
+      "found": 83,
+      "new": 4
     },
     {
       "source": "ssc.gov.in",
@@ -16,12 +16,37 @@
     },
     {
       "source": "ibps.in",
-      "ok": true,
-      "found": 4,
-      "new": 0
+      "ok": false,
+      "error": "not allowed: could not reach robots.txt (SSLError) for https://www.ibps.in/index.php/crp-updates/"
     }
   ],
   "notifications": [
+    {
+      "id": "f2bdfeb4dd3ce65d",
+      "category": "Engineering & Medical Entrance",
+      "title": "Schedule of Joint Entrance Examination (Main) 2027 - (Session 1)-reg.",
+      "posted_date": "2026-12-31",
+      "source": "nta.ac.in",
+      "link": "https://nta.ac.in/Download/Notice/Notice_20261231171806.pdf",
+      "type": "Exam Date",
+      "org": "NTA",
+      "group": "Engineering & Medical Entrance",
+      "state": "All India",
+      "exam": "JEE Main"
+    },
+    {
+      "id": "b37a7f01cc8ebe41",
+      "category": "Teaching & Research",
+      "title": "Display of Provisional Answer Keys and Question Papers with recorded Responses for Answer Key Challenge of Joint CSIR-UGC NET December 2026.",
+      "posted_date": "2026-12-31",
+      "source": "nta.ac.in",
+      "link": "https://nta.ac.in/Download/Notice/Notice_20261231174821.pdf",
+      "type": "Answer Key",
+      "org": "NTA",
+      "group": "Teaching & Research",
+      "state": "All India",
+      "exam": "CSIR-UGC NET"
+    },
     {
       "id": "97f2ce4cff6a9b64",
       "category": "Defence",
@@ -34,6 +59,31 @@
       "group": "Defence",
       "state": "All India",
       "exam": "Military School (RMS CET)"
+    },
+    {
+      "id": "2046fd174aec1d22",
+      "category": "Engineering & Medical Entrance",
+      "title": "Seeking Scribe details for availing the facility of Scribe by PwD/PwBD candidates in Joint Entrance Examination (Main) - 2027 (Session 1) examination -reg.",
+      "posted_date": "2026-12-31",
+      "source": "nta.ac.in",
+      "link": "https://nta.ac.in/Download/Notice/Notice_20261231162503.pdf",
+      "type": "Notice",
+      "org": "NTA",
+      "group": "Engineering & Medical Entrance",
+      "state": "All India",
+      "exam": "JEE Main"
+    },
+    {
+      "id": "17ffbee76747e96a",
+      "category": "Engineering & Medical Entrance",
+      "title": "NTA Concludes 2026",
+      "posted_date": "2026-12-31",
+      "source": "nta.ac.in",
+      "link": "https://nta.ac.in/Download/Notice/Notice_20261231174801.pdf",
+      "type": "Notice",
+      "org": "NTA",
+      "group": "Engineering & Medical Entrance",
+      "state": "All India"
     },
     {
       "id": "b2b5fbfda5a0ffa6",
