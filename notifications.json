@@ -1,13 +1,13 @@
 {
   "is_sample": false,
   "schema": 2,
-  "generated_at": "2027-01-01T00:07:59+05:30",
+  "generated_at": "2027-01-01T13:05:16+05:30",
   "sources": [
     {
       "source": "nta.ac.in",
       "ok": true,
       "found": 83,
-      "new": 4
+      "new": 0
     },
     {
       "source": "ssc.gov.in",
@@ -16,11 +16,50 @@
     },
     {
       "source": "ibps.in",
-      "ok": false,
-      "error": "not allowed: could not reach robots.txt (SSLError) for https://www.ibps.in/index.php/crp-updates/"
+      "ok": true,
+      "found": 5,
+      "new": 3
     }
   ],
   "notifications": [
+    {
+      "id": "d7d39178a98335c8",
+      "category": "Banking",
+      "title": "Apply Online for Various Posts in IBPS",
+      "posted_date": "2027-01-01",
+      "source": "ibps.in",
+      "link": "https://ibpsreg.ibps.in/ibpsvapdec26/",
+      "type": "Jobs",
+      "org": "IBPS",
+      "group": "Banking",
+      "state": "All India",
+      "exam": "IBPS Recruitment"
+    },
+    {
+      "id": "581088001e7676c9",
+      "category": "Banking",
+      "title": "Advertisement for Direct Recruitment of Professor & Deputy Manager - AI Application Developer on Regular Basis in IBPS",
+      "posted_date": "2027-01-01",
+      "source": "ibps.in",
+      "link": "https://www.ibps.in/wp-content/uploads/1.ADVERTISEMENT_FOR_PROFESSOR_AND_DM-AI_APPLICATION_DEVELOPER.pdf",
+      "type": "Notice",
+      "org": "IBPS",
+      "group": "Banking",
+      "state": "All India",
+      "exam": "IBPS Recruitment"
+    },
+    {
+      "id": "46237bded69867be",
+      "category": "Banking",
+      "title": "Advertisement for appointment of Executive Secretary to Director & Chief Hindi Officer on Fixed-term Full-time Contract basis",
+      "posted_date": "2027-01-01",
+      "source": "ibps.in",
+      "link": "https://www.ibps.in/wp-content/uploads/ADVERTISEMENT_FOR_EXEC_SECT__CH_HINDI_OFFICER_ON_CONTRACT_2.pdf",
+      "type": "Notice",
+      "org": "IBPS",
+      "group": "Banking",
+      "state": "All India"
+    },
     {
       "id": "f2bdfeb4dd3ce65d",
       "category": "Engineering & Medical Entrance",
