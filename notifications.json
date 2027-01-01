@@ -1,13 +1,13 @@
 {
   "is_sample": false,
   "schema": 2,
-  "generated_at": "2027-01-01T13:05:16+05:30",
+  "generated_at": "2027-01-01T21:33:08+05:30",
   "sources": [
     {
       "source": "nta.ac.in",
       "ok": true,
-      "found": 83,
-      "new": 0
+      "found": 84,
+      "new": 1
     },
     {
       "source": "ssc.gov.in",
@@ -18,7 +18,7 @@
       "source": "ibps.in",
       "ok": true,
       "found": 5,
-      "new": 3
+      "new": 0
     }
   ],
   "notifications": [
@@ -34,6 +34,19 @@
       "group": "Banking",
       "state": "All India",
       "exam": "IBPS Recruitment"
+    },
+    {
+      "id": "ac3a547c27130ad2",
+      "category": "Teaching & Research",
+      "title": "Display of Admit Cards for the Candidates of Course Code IMB26_MG250 – SWAYAM July 2026 Semester Examination – reg.",
+      "posted_date": "2027-01-01",
+      "source": "nta.ac.in",
+      "link": "https://nta.ac.in/Download/Notice/Notice_20270101154558.pdf",
+      "type": "Admit Card",
+      "org": "NTA",
+      "group": "Teaching & Research",
+      "state": "All India",
+      "exam": "SWAYAM"
     },
     {
       "id": "581088001e7676c9",
