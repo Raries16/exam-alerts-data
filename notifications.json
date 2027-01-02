@@ -1,12 +1,12 @@
 {
   "is_sample": false,
   "schema": 2,
-  "generated_at": "2027-01-01T21:33:08+05:30",
+  "generated_at": "2027-01-02T15:42:28+05:30",
   "sources": [
     {
       "source": "nta.ac.in",
       "ok": true,
-      "found": 84,
+      "found": 85,
       "new": 1
     },
     {
@@ -22,6 +22,19 @@
     }
   ],
   "notifications": [
+    {
+      "id": "cc49e05220b4e8fb",
+      "category": "Engineering & Medical Entrance",
+      "title": "Opportunity for candidates not allotted their first or second preferred Examination City to select another Examination City – Joint Entrance Examination (Main) – 2027 (Session 1) – reg.",
+      "posted_date": "2027-01-02",
+      "source": "nta.ac.in",
+      "link": "https://nta.ac.in/Download/Notice/Notice_20270102133534.pdf",
+      "type": "Admit Card",
+      "org": "NTA",
+      "group": "Engineering & Medical Entrance",
+      "state": "All India",
+      "exam": "JEE Main"
+    },
     {
       "id": "d7d39178a98335c8",
       "category": "Banking",
